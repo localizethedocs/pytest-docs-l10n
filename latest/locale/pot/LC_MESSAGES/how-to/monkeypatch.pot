@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-06 11:54+0000\n"
+"POT-Creation-Date: 2026-11-30 20:35+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,8 +26,8 @@ msgid ""
 "Sometimes tests need to invoke functionality which depends on global "
 "settings or which invokes code which cannot be easily tested such as network "
 "access.  The ``monkeypatch`` fixture helps you to safely set/delete an "
-"attribute, dictionary item or environment variable, or to modify ``sys."
-"path`` for importing."
+"attribute, dictionary item or environment variable, or to modify "
+"``sys.path`` for importing."
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:14
@@ -38,32 +38,32 @@ msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:17
 msgid ""
-":meth:`monkeypatch.setattr(obj, name, value, raising=True) <pytest."
-"MonkeyPatch.setattr>`"
+":meth:`monkeypatch.setattr(obj, name, value, raising=True) "
+"<pytest.MonkeyPatch.setattr>`"
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:18
 msgid ""
-":meth:`monkeypatch.delattr(obj, name, raising=True) <pytest.MonkeyPatch."
-"delattr>`"
+":meth:`monkeypatch.delattr(obj, name, raising=True) "
+"<pytest.MonkeyPatch.delattr>`"
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:19
 msgid ""
-":meth:`monkeypatch.setitem(mapping, name, value) <pytest.MonkeyPatch."
-"setitem>`"
+":meth:`monkeypatch.setitem(mapping, name, value) "
+"<pytest.MonkeyPatch.setitem>`"
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:20
 msgid ""
-":meth:`monkeypatch.delitem(obj, name, raising=True) <pytest.MonkeyPatch."
-"delitem>`"
+":meth:`monkeypatch.delitem(obj, name, raising=True) "
+"<pytest.MonkeyPatch.delitem>`"
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:21
 msgid ""
-":meth:`monkeypatch.setenv(name, value, prepend=None) <pytest.MonkeyPatch."
-"setenv>`"
+":meth:`monkeypatch.setenv(name, value, prepend=None) "
+"<pytest.MonkeyPatch.setenv>`"
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:22
@@ -73,8 +73,8 @@ msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:23
 msgid ""
-":meth:`monkeypatch.syspath_prepend(path) <pytest.MonkeyPatch."
-"syspath_prepend>`"
+":meth:`monkeypatch.syspath_prepend(path) "
+"<pytest.MonkeyPatch.syspath_prepend>`"
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:24
@@ -101,61 +101,67 @@ msgstr ""
 msgid ""
 "1. Modifying the behavior of a function or the property of a class for a "
 "test e.g. there is an API call or database connection you will not make for "
-"a test but you know what the expected output should be. Use :py:meth:"
-"`monkeypatch.setattr <MonkeyPatch.setattr>` to patch the function or "
-"property with your desired testing behavior. This can include your own "
-"functions. Use :py:meth:`monkeypatch.delattr <MonkeyPatch.delattr>` to "
-"remove the function or property for the test."
+"a test but you know what the expected output should be. "
+"Use :py:meth:`monkeypatch.setattr <MonkeyPatch.setattr>` to patch the "
+"function or property with your desired testing behavior. This can include "
+"your own functions. Use :py:meth:`monkeypatch.delattr <MonkeyPatch.delattr>` "
+"to remove the function or property for the test."
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:41
 msgid ""
 "2. Modifying the values of dictionaries e.g. you have a global configuration "
-"that you want to modify for certain test cases. Use :py:meth:`monkeypatch."
-"setitem <MonkeyPatch.setitem>` to patch the dictionary for the test. :py:"
-"meth:`monkeypatch.delitem <MonkeyPatch.delitem>` can be used to remove items."
+"that you want to modify for certain test cases. "
+"Use :py:meth:`monkeypatch.setitem <MonkeyPatch.setitem>` to patch the "
+"dictionary for the test. :py:meth:`monkeypatch.delitem "
+"<MonkeyPatch.delitem>` can be used to remove items."
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:45
 msgid ""
 "3. Modifying environment variables for a test e.g. to test program behavior "
 "if an environment variable is missing, or to set multiple values to a known "
-"variable. :py:meth:`monkeypatch.setenv <MonkeyPatch.setenv>` and :py:meth:"
-"`monkeypatch.delenv <MonkeyPatch.delenv>` can be used for these patches."
+"variable. :py:meth:`monkeypatch.setenv <MonkeyPatch.setenv>` "
+"and :py:meth:`monkeypatch.delenv <MonkeyPatch.delenv>` can be used for these "
+"patches."
 msgstr ""
 
 #: ../../../doc/en/how-to/monkeypatch.rst:50
 msgid ""
 "4. Use ``monkeypatch.setenv(\"PATH\", value, prepend=os.pathsep)`` to modify "
 "``$PATH``, and :py:meth:`monkeypatch.chdir <MonkeyPatch.chdir>` to change "
-"the context of the current working directory during a test."
+"the context of the current working directory during a test. If the variable "
+"is set but empty, this issues a warning, because an empty entry in ``$PATH`` "
+"means the current directory; pass ``empty=\"keep\"`` or ``empty=\"skip\"`` "
+"to choose whether the separator stays and silence the warning."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:54
+#: ../../../doc/en/how-to/monkeypatch.rst:56
 msgid ""
 "5. Use :py:meth:`monkeypatch.syspath_prepend <MonkeyPatch.syspath_prepend>` "
-"to modify ``sys.path`` which will also call ``pkg_resources."
-"fixup_namespace_packages`` and :py:func:`importlib.invalidate_caches`."
+"to modify ``sys.path`` which will also call "
+"``pkg_resources.fixup_namespace_packages`` "
+"and :py:func:`importlib.invalidate_caches`."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:57
+#: ../../../doc/en/how-to/monkeypatch.rst:59
 msgid ""
 "6. Use :py:meth:`monkeypatch.context <MonkeyPatch.context>` to apply patches "
 "only in a specific scope, which can help control teardown of complex "
 "fixtures or patches to the stdlib."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:60
+#: ../../../doc/en/how-to/monkeypatch.rst:62
 msgid ""
 "See the `monkeypatch blog post`_ for some introduction material and a "
 "discussion of its motivation."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:66
+#: ../../../doc/en/how-to/monkeypatch.rst:68
 msgid "Monkeypatching functions"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:68
+#: ../../../doc/en/how-to/monkeypatch.rst:70
 msgid ""
 "Consider a scenario where you are working with user directories. In the "
 "context of testing, you do not want your test to depend on the running user. "
@@ -163,18 +169,18 @@ msgid ""
 "always return a specific value."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:73
+#: ../../../doc/en/how-to/monkeypatch.rst:75
 msgid ""
 "In this example, :py:meth:`monkeypatch.setattr <MonkeyPatch.setattr>` is "
 "used to patch ``Path.home`` so that the known testing path ``Path(\"/"
 "abc\")`` is always used when the test is run. This removes any dependency on "
 "the running user for testing purposes. :py:meth:`monkeypatch.setattr "
 "<MonkeyPatch.setattr>` must be called before the function which will use the "
-"patched function is called. After the test function finishes the ``Path."
-"home`` modification will be undone."
+"patched function is called. After the test function finishes the "
+"``Path.home`` modification will be undone."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:80
+#: ../../../doc/en/how-to/monkeypatch.rst:82
 msgid ""
 "# contents of test_module.py with source code and the test\n"
 "from pathlib import Path\n"
@@ -201,11 +207,11 @@ msgid ""
 "    assert x == Path(\"/abc/.ssh\")"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:107
+#: ../../../doc/en/how-to/monkeypatch.rst:109
 msgid "Monkeypatching returned objects: building mock classes"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:109
+#: ../../../doc/en/how-to/monkeypatch.rst:111
 msgid ""
 ":py:meth:`monkeypatch.setattr <MonkeyPatch.setattr>` can be used in "
 "conjunction with classes to mock returned objects from functions instead of "
@@ -213,7 +219,7 @@ msgid ""
 "response."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:113
+#: ../../../doc/en/how-to/monkeypatch.rst:115
 msgid ""
 "# contents of app.py, a simple API retrieval example\n"
 "import requests\n"
@@ -225,14 +231,14 @@ msgid ""
 "    return r.json()"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:124
+#: ../../../doc/en/how-to/monkeypatch.rst:126
 msgid ""
 "We need to mock ``r``, the returned response object for testing purposes. "
 "The mock of ``r`` needs a ``.json()`` method which returns a dictionary. "
 "This can be done in our test file by defining a class to represent ``r``."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:128
+#: ../../../doc/en/how-to/monkeypatch.rst:130
 msgid ""
 "# contents of test_app.py, a simple test for our API retrieval\n"
 "# import requests for the purposes of monkeypatching\n"
@@ -266,7 +272,7 @@ msgid ""
 "    assert result[\"mock_key\"] == \"mock_response\""
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:162
+#: ../../../doc/en/how-to/monkeypatch.rst:164
 msgid ""
 "``monkeypatch`` applies the mock for ``requests.get`` with our ``mock_get`` "
 "function. The ``mock_get`` function returns an instance of the "
@@ -274,7 +280,7 @@ msgid ""
 "known testing dictionary and does not require any outside API connection."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:167
+#: ../../../doc/en/how-to/monkeypatch.rst:169
 msgid ""
 "You can build the ``MockResponse`` class with the appropriate degree of "
 "complexity for the scenario you are testing. For instance, it could include "
@@ -282,11 +288,11 @@ msgid ""
 "from the ``json()`` mocked method based on input strings."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:172
+#: ../../../doc/en/how-to/monkeypatch.rst:174
 msgid "This mock can be shared across tests using a ``fixture``:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:174
+#: ../../../doc/en/how-to/monkeypatch.rst:176
 msgid ""
 "# contents of test_app.py, a simple test for our API retrieval\n"
 "import pytest\n"
@@ -321,24 +327,24 @@ msgid ""
 "    assert result[\"mock_key\"] == \"mock_response\""
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:208
+#: ../../../doc/en/how-to/monkeypatch.rst:210
 msgid ""
 "Furthermore, if the mock was designed to be applied to all tests, the "
 "``fixture`` could be moved to a ``conftest.py`` file and use the with "
 "``autouse=True`` option."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:213
+#: ../../../doc/en/how-to/monkeypatch.rst:215
 msgid "Global patch example: preventing \"requests\" from remote operations"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:215
+#: ../../../doc/en/how-to/monkeypatch.rst:217
 msgid ""
 "If you want to prevent the \"requests\" library from performing http "
 "requests in all your tests, you can do:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:218
+#: ../../../doc/en/how-to/monkeypatch.rst:220
 msgid ""
 "# contents of conftest.py\n"
 "import pytest\n"
@@ -350,14 +356,14 @@ msgid ""
 "    monkeypatch.delattr(\"requests.sessions.Session.request\")"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:229
+#: ../../../doc/en/how-to/monkeypatch.rst:231
 msgid ""
 "This autouse fixture will be executed for each test function and it will "
 "delete the method ``request.session.Session.request`` so that any attempts "
 "within tests to create http requests will fail."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:236
+#: ../../../doc/en/how-to/monkeypatch.rst:238
 msgid ""
 "Be advised that it is not recommended to patch builtin functions such as "
 "``open``, ``compile``, etc., because it might break pytest's internals. If "
@@ -365,24 +371,25 @@ msgid ""
 "and :option:`--capture=no` might help although there's no guarantee."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:243
+#: ../../../doc/en/how-to/monkeypatch.rst:245
 msgid ""
 "Mind that patching ``stdlib`` functions and some third-party libraries used "
 "by pytest might break pytest itself. Prefer patching the reference that your "
 "code uses instead of patching the original object in the standard library. "
-"For example, if your module does ``from os import getcwd``, patch ``mymodule."
-"getcwd`` rather than ``os.getcwd``."
+"For example, if your module does ``from os import getcwd``, patch "
+"``mymodule.getcwd`` rather than ``os.getcwd``."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:249
+#: ../../../doc/en/how-to/monkeypatch.rst:251
 msgid ""
 "For code that you control, a safer long-term pattern is to make dependencies "
 "explicit so they can be passed into the code under test instead of patched "
-"globally. When patching a stdlib object is unavoidable, use :meth:"
-"`MonkeyPatch.context` to limit the patching to the block you want tested:"
+"globally. When patching a stdlib object is unavoidable, "
+"use :meth:`MonkeyPatch.context` to limit the patching to the block you want "
+"tested:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:254
+#: ../../../doc/en/how-to/monkeypatch.rst:256
 msgid ""
 "import functools\n"
 "\n"
@@ -393,15 +400,15 @@ msgid ""
 "        assert functools.partial == 3"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:264
+#: ../../../doc/en/how-to/monkeypatch.rst:266
 msgid "See :issue:`3290` for details."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:268
+#: ../../../doc/en/how-to/monkeypatch.rst:270
 msgid "Monkeypatching environment variables"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:270
+#: ../../../doc/en/how-to/monkeypatch.rst:272
 msgid ""
 "If you are working with environment variables you often need to safely "
 "change the values or delete them from the system for testing purposes. "
@@ -409,7 +416,7 @@ msgid ""
 "``delenv`` method. Our example code to test:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:274
+#: ../../../doc/en/how-to/monkeypatch.rst:276
 msgid ""
 "# contents of our original code file e.g. code.py\n"
 "import os\n"
@@ -426,7 +433,7 @@ msgid ""
 "    return username.lower()"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:290
+#: ../../../doc/en/how-to/monkeypatch.rst:292
 msgid ""
 "There are two potential paths. First, the ``USER`` environment variable is "
 "set to a value. Second, the ``USER`` environment variable does not exist. "
@@ -434,7 +441,7 @@ msgid ""
 "running environment:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:294
+#: ../../../doc/en/how-to/monkeypatch.rst:296
 msgid ""
 "# contents of our test file e.g. test_code.py\n"
 "import pytest\n"
@@ -454,13 +461,13 @@ msgid ""
 "        _ = get_os_user_lower()"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:313
+#: ../../../doc/en/how-to/monkeypatch.rst:315
 msgid ""
 "This behavior can be moved into ``fixture`` structures and shared across "
 "tests:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:315
+#: ../../../doc/en/how-to/monkeypatch.rst:317
 msgid ""
 "# contents of our test file e.g. test_code.py\n"
 "import pytest\n"
@@ -486,18 +493,18 @@ msgid ""
 "        _ = get_os_user_lower()"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:342
+#: ../../../doc/en/how-to/monkeypatch.rst:344
 msgid "Monkeypatching dictionaries"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:344
+#: ../../../doc/en/how-to/monkeypatch.rst:346
 msgid ""
 ":py:meth:`monkeypatch.setitem <MonkeyPatch.setitem>` can be used to safely "
 "set the values of dictionaries to specific values during tests. Take this "
 "simplified connection string example:"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:347
+#: ../../../doc/en/how-to/monkeypatch.rst:349
 msgid ""
 "# contents of app.py to generate a simple connection string\n"
 "DEFAULT_CONFIG = {\"user\": \"user1\", \"database\": \"db1\"}\n"
@@ -509,13 +516,13 @@ msgid ""
 "    return f\"User Id={config['user']}; Location={config['database']};\""
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:358
+#: ../../../doc/en/how-to/monkeypatch.rst:360
 msgid ""
 "For testing purposes we can patch the ``DEFAULT_CONFIG`` dictionary to "
 "specific values."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:360
+#: ../../../doc/en/how-to/monkeypatch.rst:362
 msgid ""
 "# contents of test_app.py\n"
 "# app.py with the connection string function (prior code block)\n"
@@ -536,13 +543,13 @@ msgid ""
 "    assert result == expected"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:380
+#: ../../../doc/en/how-to/monkeypatch.rst:382
 msgid ""
 "You can use the :py:meth:`monkeypatch.delitem <MonkeyPatch.delitem>` to "
 "remove values."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:382
+#: ../../../doc/en/how-to/monkeypatch.rst:384
 msgid ""
 "# contents of test_app.py\n"
 "import pytest\n"
@@ -561,13 +568,13 @@ msgid ""
 "        _ = app.create_connection_string()"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:401
+#: ../../../doc/en/how-to/monkeypatch.rst:403
 msgid ""
 "The modularity of fixtures gives you the flexibility to define separate "
 "fixtures for each potential mock and reference them in the needed tests."
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:404
+#: ../../../doc/en/how-to/monkeypatch.rst:406
 msgid ""
 "# contents of test_app.py\n"
 "import pytest\n"
@@ -608,10 +615,10 @@ msgid ""
 "        _ = app.create_connection_string()"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:448
+#: ../../../doc/en/how-to/monkeypatch.rst:450
 msgid "API Reference"
 msgstr ""
 
-#: ../../../doc/en/how-to/monkeypatch.rst:450
+#: ../../../doc/en/how-to/monkeypatch.rst:452
 msgid "Consult the docs for the :class:`MonkeyPatch` class."
 msgstr ""
