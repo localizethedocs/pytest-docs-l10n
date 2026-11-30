@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 17:34+0000\n"
+"POT-Creation-Date: 2026-11-30 20:35+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -717,8 +717,8 @@ msgstr ""
 #: _pytest.outcomes.importorskip:30
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/raises.py:docstring
 #: _pytest.raises.RaisesGroup.matches:4
-#: ../../../doc/en/reference/reference.rst:3096
-#: ../../../doc/en/reference/reference.rst:3360
+#: ../../../doc/en/reference/reference.rst:3101
+#: ../../../doc/en/reference/reference.rst:3365
 msgid "Example::"
 msgstr ""
 
@@ -1520,7 +1520,7 @@ msgstr ""
 #: of _pytest.monkeypatch.MonkeyPatch.setattr:3
 #: ../../../doc/en/reference/reference.rst:190
 #: ../../../doc/en/reference/reference.rst:302
-#: ../../../doc/en/reference/reference.rst:1414
+#: ../../../doc/en/reference/reference.rst:1419
 msgid "For example:"
 msgstr ""
 
@@ -1734,7 +1734,7 @@ msgid ""
 msgstr ""
 
 #: ../../../doc/en/reference/reference.rst:331
-#: ../../../doc/en/reference/reference.rst:3060
+#: ../../../doc/en/reference/reference.rst:3065
 msgid "Fixtures"
 msgstr ""
 
@@ -2644,6 +2644,19 @@ msgid ""
 msgstr ""
 
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/monkeypatch.py:docstring
+#: of _pytest.monkeypatch.MonkeyPatch.setenv:7
+msgid ""
+"An empty value is not the same as an unset one for every variable: for "
+"example, an empty entry in ``PATH`` means the current directory, while other "
+"variables treat an empty value as unset. So if the variable is set but "
+"empty, ``empty`` controls the result of ``prepend``: ``\"keep\"`` gives "
+"``value + prepend``, and ``\"skip\"`` gives just ``value``. If ``empty`` is "
+"not given, the ``\"keep\"`` behavior is used and "
+"a :class:`pytest.PytestWarning` is issued. ``empty`` is ignored when "
+"``prepend`` is not given."
+msgstr ""
+
+#: ../../../../../.conda/lib/python3.12/site-packages/_pytest/monkeypatch.py:docstring
 #: of _pytest.monkeypatch.MonkeyPatch.delenv:1
 msgid "Delete ``name`` from the environment."
 msgstr ""
@@ -3316,7 +3329,7 @@ msgstr ""
 #: of _pytest.pytester.Pytester.run:3
 msgid ""
 "Run a process using :py:class:`subprocess.Popen` saving the stdout and "
-"stderr."
+"stderr. The output is decoded as UTF-8, with undecodable bytes escaped."
 msgstr ""
 
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/pytester.py:docstring
@@ -5924,8 +5937,8 @@ msgstr ""
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/hookspec.py:docstring
 #: of _pytest.hookspec.pytest_assertion_pass:15
 #: _pytest.hookspec.pytest_assertion_pass:22
-#: ../../../doc/en/reference/reference.rst:1617
-#: ../../../doc/en/reference/reference.rst:1624
+#: ../../../doc/en/reference/reference.rst:1622
+#: ../../../doc/en/reference/reference.rst:1629
 msgid ""
 "[pytest]\n"
 "enable_assertion_pass_hook = true"
@@ -6308,16 +6321,22 @@ msgstr ""
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/nodes.py:docstring
 #: of _pytest.nodes.Node.iter_markers:3
 #: _pytest.nodes.Node.iter_markers_with_node:3
+msgid "The markers are returned from closest to farthest."
+msgstr ""
+
+#: ../../../../../.conda/lib/python3.12/site-packages/_pytest/nodes.py:docstring
+#: of _pytest.nodes.Node.iter_markers:5
+#: _pytest.nodes.Node.iter_markers_with_node:5
 msgid "If given, filter the results by the name attribute."
 msgstr ""
 
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/nodes.py:docstring
-#: of _pytest.nodes.Node.iter_markers:4
+#: of _pytest.nodes.Node.iter_markers:6
 msgid "An iterator of the markers of the node."
 msgstr ""
 
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/nodes.py:docstring
-#: of _pytest.nodes.Node.iter_markers_with_node:4
+#: of _pytest.nodes.Node.iter_markers_with_node:6
 msgid "An iterator of (node, mark) tuples."
 msgstr ""
 
@@ -7329,8 +7348,8 @@ msgstr ""
 
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/config/__init__.py:docstring
 #: of _pytest.config.Config.get_verbosity:25
-#: ../../../doc/en/reference/reference.rst:2785
-#: ../../../doc/en/reference/reference.rst:2792
+#: ../../../doc/en/reference/reference.rst:2790
+#: ../../../doc/en/reference/reference.rst:2797
 msgid ""
 "[pytest]\n"
 "verbosity_assertions = 2"
@@ -8687,9 +8706,9 @@ msgstr ""
 
 #: ../../../../../.conda/lib/python3.12/site-packages/_pytest/raises.py:docstring
 #: of _pytest.raises.RaisesExc:29 _pytest.raises.RaisesExc.matches:4
-#: _pytest.raises.RaisesGroup:52 ../../../doc/en/reference/reference.rst:2905
-#: ../../../doc/en/reference/reference.rst:2927
-#: ../../../doc/en/reference/reference.rst:3158
+#: _pytest.raises.RaisesGroup:52 ../../../doc/en/reference/reference.rst:2910
+#: ../../../doc/en/reference/reference.rst:2932
+#: ../../../doc/en/reference/reference.rst:3163
 msgid "Examples::"
 msgstr ""
 
@@ -9445,18 +9464,27 @@ msgid ""
 "code output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1260
-msgid "Sets the :envvar:`PYTEST_THEME` to be either *dark* or *light*."
+#: ../../../doc/en/reference/reference.rst:1258
+msgid ""
+"When set, code is highlighted with 256 colors, or with true colors if the "
+"``COLORTERM`` environment variable is ``truecolor`` or ``24bit``. When "
+"unset, pytest uses the terminal's own 16-color palette."
 msgstr ""
 
 #: ../../../doc/en/reference/reference.rst:1264
+msgid ""
+"Selects the *dark* (default) or *light* variant of the default 16-color "
+"highlighting. Has no effect when :envvar:`PYTEST_THEME` is set."
+msgstr ""
+
+#: ../../../doc/en/reference/reference.rst:1269
 msgid ""
 "When set to ``1``, pytest will use color in terminal output. When set to "
 "``0``, pytest will not use color. ``PY_COLORS`` takes precedence over "
 "``NO_COLOR`` and ``FORCE_COLOR``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1270
+#: ../../../doc/en/reference/reference.rst:1275
 msgid ""
 "When set to a non-empty string (regardless of value), pytest will not use "
 "color in terminal output. ``PY_COLORS`` takes precedence over ``NO_COLOR``, "
@@ -9464,14 +9492,14 @@ msgid ""
 "color.org/>`__ for other libraries supporting this community standard."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1276
+#: ../../../doc/en/reference/reference.rst:1281
 msgid ""
 "When set to a non-empty string (regardless of value), pytest will use color "
 "in terminal output. ``PY_COLORS`` and ``NO_COLOR`` take precedence over "
 "``FORCE_COLOR``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1280
+#: ../../../doc/en/reference/reference.rst:1285
 msgid "Exceptions"
 msgstr ""
 
@@ -9485,12 +9513,12 @@ msgstr ""
 msgid "Could not return a requested fixture (missing or invalid)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1291
-#: ../../../doc/en/reference/reference.rst:3287
+#: ../../../doc/en/reference/reference.rst:1296
+#: ../../../doc/en/reference/reference.rst:3292
 msgid "Warnings"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1293
+#: ../../../doc/en/reference/reference.rst:1298
 msgid ""
 "Custom warnings generated in some situations such as improper usage or "
 "deprecated features."
@@ -9596,28 +9624,28 @@ msgstr ""
 msgid "Such exceptions don't propagate normally."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1335
+#: ../../../doc/en/reference/reference.rst:1340
 msgid ""
 "Consult the :ref:`internal-warnings` section in the documentation for more "
 "information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1341
+#: ../../../doc/en/reference/reference.rst:1346
 msgid "Configuration Options"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1343
+#: ../../../doc/en/reference/reference.rst:1348
 msgid ""
 "Here is a list of builtin configuration options that may be written in a "
 "``pytest.ini`` (or ``.pytest.ini``), ``pyproject.toml``, ``tox.ini``, or "
 "``setup.cfg`` file, usually located at the root of your repository."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1346
+#: ../../../doc/en/reference/reference.rst:1351
 msgid "To see each file format in detail, see :ref:`config file formats`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1349
+#: ../../../doc/en/reference/reference.rst:1354
 msgid ""
 "Usage of ``setup.cfg`` is not recommended except for very simple use cases. "
 "``.cfg`` files use a different parser than ``pytest.ini`` and ``tox.ini`` "
@@ -9626,14 +9654,14 @@ msgid ""
 "``pyproject.toml``, to hold your pytest configuration."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1354
+#: ../../../doc/en/reference/reference.rst:1359
 msgid ""
 "Configuration options may be overwritten in the command-line by using ``-o/--"
 "override-ini``, which can also be passed multiple times. The expected format "
 "is ``name=value``. For example::"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1357
+#: ../../../doc/en/reference/reference.rst:1362
 msgid "pytest -o console_output_style=classic -o cache_dir=/tmp/mycache"
 msgstr ""
 
@@ -9641,14 +9669,14 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1363
+#: ../../../doc/en/reference/reference.rst:1368
 msgid ""
 "Add the specified ``OPTS`` to the set of command line arguments as if they "
 "had been specified by the user. Example: if you have this configuration file "
 "content:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1366
+#: ../../../doc/en/reference/reference.rst:1371
 msgid ""
 "# content of pytest.toml\n"
 "[pytest]\n"
@@ -9656,11 +9684,11 @@ msgid ""
 "info"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1372
+#: ../../../doc/en/reference/reference.rst:1377
 msgid "issuing ``pytest test_hello.py`` actually means:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1374
+#: ../../../doc/en/reference/reference.rst:1379
 msgid "pytest --maxfail=2 -rf test_hello.py"
 msgstr ""
 
@@ -9668,7 +9696,7 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1383
+#: ../../../doc/en/reference/reference.rst:1388
 msgid ""
 "Sets the directory where the cache plugin's content is stored. Directory may "
 "be relative or absolute path. If setting relative path, then directory is "
@@ -9677,27 +9705,27 @@ msgid ""
 "about cache plugin please refer to :ref:`cache_provider`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1395
+#: ../../../doc/en/reference/reference.rst:1400
 msgid ""
 "Setting this to ``false`` will make pytest collect classes/functions from "
 "test files **only** if they are defined in that file (as opposed to imported "
 "there)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1400
-#: ../../../doc/en/reference/reference.rst:1407
+#: ../../../doc/en/reference/reference.rst:1405
+#: ../../../doc/en/reference/reference.rst:1412
 msgid ""
 "[pytest]\n"
 "collect_imported_tests = false"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1412
+#: ../../../doc/en/reference/reference.rst:1417
 msgid ""
 "pytest traditionally collects classes/functions in the test module namespace "
 "even if they are imported from another file."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1416
+#: ../../../doc/en/reference/reference.rst:1421
 msgid ""
 "# contents of src/domain.py\n"
 "class Testament: ...\n"
@@ -9710,7 +9738,7 @@ msgid ""
 "def test_testament(): ..."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1428
+#: ../../../doc/en/reference/reference.rst:1433
 msgid ""
 "In this scenario, with the default options, pytest will collect the class "
 "`Testament` from `tests/test_testament.py` because it starts with `Test`, "
@@ -9718,26 +9746,26 @@ msgid ""
 "module namespace."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1430
+#: ../../../doc/en/reference/reference.rst:1435
 msgid ""
 "Set ``collected_imported_tests`` to ``false`` in the configuration file "
 "prevents that."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1436
+#: ../../../doc/en/reference/reference.rst:1441
 msgid ""
 "Controls if pytest should attempt to identify `namespace packages <https://"
 "packaging.python.org/en/latest/guides/packaging-namespace-packages>`__ when "
 "collecting Python modules."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1439
+#: ../../../doc/en/reference/reference.rst:1444
 msgid ""
 "Set to ``True`` if the package you are testing is part of a namespace "
 "package. Namespace packages are also supported as :option:`--pyargs` target."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1442
+#: ../../../doc/en/reference/reference.rst:1447
 msgid ""
 "Only `native namespace packages <https://packaging.python.org/en/latest/"
 "guides/packaging-namespace-packages/#native-namespace-packages>`__ are "
@@ -9746,7 +9774,7 @@ msgid ""
 "namespace-packages>`__."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1445
+#: ../../../doc/en/reference/reference.rst:1450
 msgid ""
 "For best results when using `consider_namespace_packages`, pytest needs to "
 "be able to import your namespace packages. This is best achieved by "
@@ -9756,54 +9784,54 @@ msgid ""
 "packages, consider adding the namespace root paths to :confval:`pythonpath`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1457
+#: ../../../doc/en/reference/reference.rst:1462
 msgid "Sets the console output style while running tests:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1459
+#: ../../../doc/en/reference/reference.rst:1464
 msgid "``classic``: classic pytest output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1460
+#: ../../../doc/en/reference/reference.rst:1465
 msgid ""
 "``progress``: like classic pytest output, but with a progress indicator."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1461
+#: ../../../doc/en/reference/reference.rst:1466
 msgid ""
 "``progress-even-when-capture-no``: allows the use of the progress indicator "
 "even when ``capture=no``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1462
+#: ../../../doc/en/reference/reference.rst:1467
 msgid ""
 "``count``: like progress, but shows progress as the number of tests "
 "completed instead of a percent."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1463
+#: ../../../doc/en/reference/reference.rst:1468
 msgid "``times``: show tests duration."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1465
+#: ../../../doc/en/reference/reference.rst:1470
 msgid ""
 "You can fallback to ``classic`` if you prefer or the new mode is causing "
 "unexpected problems:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1470
+#: ../../../doc/en/reference/reference.rst:1475
 msgid ""
 "[pytest]\n"
 "console_output_style = \"classic\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1477
+#: ../../../doc/en/reference/reference.rst:1482
 msgid ""
 "[pytest]\n"
 "console_output_style = classic"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1489
+#: ../../../doc/en/reference/reference.rst:1494
 msgid ""
 "pytest by default escapes any non-ascii characters used in unicode strings "
 "for the parametrization because it has several downsides. If however you "
@@ -9811,26 +9839,26 @@ msgid ""
 "terminal as is (non-escaped), use this option in your configuration file:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1497
-#: ../../../doc/en/reference/reference.rst:1504
+#: ../../../doc/en/reference/reference.rst:1502
+#: ../../../doc/en/reference/reference.rst:1509
 msgid ""
 "[pytest]\n"
 "disable_test_id_escaping_and_forfeit_all_rights_to_community_support = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1509
+#: ../../../doc/en/reference/reference.rst:1514
 msgid ""
 "Keep in mind however that this might cause unwanted side effects and even "
 "bugs depending on the OS used and plugins currently installed, so use it at "
 "your own risk."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1513
-#: ../../../doc/en/reference/reference.rst:1561
+#: ../../../doc/en/reference/reference.rst:1518
+#: ../../../doc/en/reference/reference.rst:1566
 msgid "See :ref:`parametrizemark`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1522
+#: ../../../doc/en/reference/reference.rst:1527
 msgid ""
 "Strategy for handling long ``str`` or ``bytes`` parameter values when auto-"
 "generating test IDs for ``@pytest.mark.parametrize``. This only affects auto-"
@@ -9838,122 +9866,122 @@ msgid ""
 "id=...)`` are never affected."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1527
+#: ../../../doc/en/reference/reference.rst:1532
 msgid "Available strategies:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1529
+#: ../../../doc/en/reference/reference.rst:1534
 msgid "``short``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1530
+#: ../../../doc/en/reference/reference.rst:1535
 msgid ""
 "Values over 100 characters are replaced with ``<argname><index>`` (e.g. "
 "``a0``, ``a1``). This is the default."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1533
+#: ../../../doc/en/reference/reference.rst:1538
 msgid "``sha256``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1534
+#: ../../../doc/en/reference/reference.rst:1539
 msgid ""
 "Replace the value with its SHA-256 hex digest, producing a fixed-length, "
 "content-based ID."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1537
+#: ../../../doc/en/reference/reference.rst:1542
 msgid "``legacy``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1538
+#: ../../../doc/en/reference/reference.rst:1543
 msgid ""
 "Keep the full value as the ID regardless of length. Use this for temporary "
 "backward compatibility during migration."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1541
+#: ../../../doc/en/reference/reference.rst:1546
 msgid "``disallow``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1542
+#: ../../../doc/en/reference/reference.rst:1547
 msgid ""
 "Raise an error for values over 100 characters, requiring the user to set "
 "explicit IDs."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1545
+#: ../../../doc/en/reference/reference.rst:1550
 msgid "Example configuration:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1549
+#: ../../../doc/en/reference/reference.rst:1554
 msgid ""
 "[pytest]\n"
 "parametrize_long_str_id_strategy = \"sha256\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1556
+#: ../../../doc/en/reference/reference.rst:1561
 msgid ""
 "[pytest]\n"
 "parametrize_long_str_id_strategy = sha256"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1567
+#: ../../../doc/en/reference/reference.rst:1572
 msgid ""
 "Default encoding to use to decode text files with docstrings. :ref:`See how "
 "pytest handles doctests <doctest>`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1574
+#: ../../../doc/en/reference/reference.rst:1579
 msgid ""
 "One or more doctest flag names from the standard ``doctest`` "
 "module. :ref:`See how pytest handles doctests <doctest>`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1582
+#: ../../../doc/en/reference/reference.rst:1587
 msgid "Allows to pick the action for empty parametersets in parameterization"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1584
+#: ../../../doc/en/reference/reference.rst:1589
 msgid "``skip`` skips tests with an empty parameterset"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1585
+#: ../../../doc/en/reference/reference.rst:1590
 msgid "``xfail`` marks tests with an empty parameterset as xfail(run=False)"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1586
+#: ../../../doc/en/reference/reference.rst:1591
 msgid ""
 "``fail_at_collect`` raises an exception if parametrize collects an empty "
 "parameter set"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1590
+#: ../../../doc/en/reference/reference.rst:1595
 msgid ""
 "[pytest]\n"
 "empty_parameter_set_mark = \"xfail\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1597
+#: ../../../doc/en/reference/reference.rst:1602
 msgid ""
 "[pytest]\n"
 "empty_parameter_set_mark = xfail"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1604
+#: ../../../doc/en/reference/reference.rst:1609
 msgid ""
 "The default value of this option is planned to change to ``xfail`` in future "
 "releases as this is considered less error prone, see :issue:`3155` for more "
 "details."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1612
+#: ../../../doc/en/reference/reference.rst:1617
 msgid ""
 "Enables the :hook:`pytest_assertion_pass` hook. Make sure to delete any "
 "previously generated ``.pyc`` cache files."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1634
+#: ../../../doc/en/reference/reference.rst:1639
 msgid ""
 "Exit the pytest process after the per-test timeout is reached by passing "
 "`exit=True` to the :func:`faulthandler.dump_traceback_later` function. This "
@@ -9961,15 +9989,15 @@ msgid ""
 "are prone to putting the main Python interpreter into a deadlock state."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1641
-#: ../../../doc/en/reference/reference.rst:1649
+#: ../../../doc/en/reference/reference.rst:1646
+#: ../../../doc/en/reference/reference.rst:1654
 msgid ""
 "[pytest]\n"
 "faulthandler_timeout = 5\n"
 "faulthandler_exit_on_timeout = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1661
+#: ../../../doc/en/reference/reference.rst:1666
 msgid ""
 "Dumps the tracebacks of all threads if a test takes longer than ``X`` "
 "seconds to run (including fixture setup and teardown). Implemented using "
@@ -9977,25 +10005,25 @@ msgid ""
 "apply."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1667
-#: ../../../doc/en/reference/reference.rst:1674
+#: ../../../doc/en/reference/reference.rst:1672
+#: ../../../doc/en/reference/reference.rst:1679
 msgid ""
 "[pytest]\n"
 "faulthandler_timeout = 5"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1679
+#: ../../../doc/en/reference/reference.rst:1684
 msgid "For more information please refer to :ref:`faulthandler`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1685
+#: ../../../doc/en/reference/reference.rst:1690
 msgid ""
 "Sets a list of filters and actions that should be taken for matched "
 "warnings. By default all warnings emitted during the test session will be "
 "displayed in a summary at the end of the test session."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1691
+#: ../../../doc/en/reference/reference.rst:1696
 msgid ""
 "[pytest]\n"
 "filterwarnings = [\n"
@@ -10006,7 +10034,7 @@ msgid ""
 "]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1703
+#: ../../../doc/en/reference/reference.rst:1708
 msgid ""
 "[pytest]\n"
 "filterwarnings =\n"
@@ -10015,25 +10043,25 @@ msgid ""
 "    ignore:function ham\\(\\) should not be used:UserWarning"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1711
+#: ../../../doc/en/reference/reference.rst:1716
 msgid ""
 "This tells pytest to ignore deprecation warnings and turn all other warnings "
 "into errors. For more information please refer to :ref:`warnings`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1719
-#: ../../../doc/en/reference/reference.rst:1981
-#: ../../../doc/en/reference/reference.rst:2100
-#: ../../../doc/en/reference/reference.rst:2175
-#: ../../../doc/en/reference/reference.rst:2646
-#: ../../../doc/en/reference/reference.rst:2778
-#: ../../../doc/en/reference/reference.rst:2830
-#: ../../../doc/en/reference/reference.rst:2861
+#: ../../../doc/en/reference/reference.rst:1724
+#: ../../../doc/en/reference/reference.rst:1986
+#: ../../../doc/en/reference/reference.rst:2105
+#: ../../../doc/en/reference/reference.rst:2180
+#: ../../../doc/en/reference/reference.rst:2651
+#: ../../../doc/en/reference/reference.rst:2783
+#: ../../../doc/en/reference/reference.rst:2835
+#: ../../../doc/en/reference/reference.rst:2866
 msgid ""
 "Added support for specifying the value as an integer in TOML configuration."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1722
+#: ../../../doc/en/reference/reference.rst:1727
 msgid ""
 "Maximum number of warnings allowed before the test run is considered a "
 "failure. When all tests pass, but the total number of warnings exceeds this "
@@ -10041,67 +10069,67 @@ msgid ""
 "(code ``6``)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1728
-#: ../../../doc/en/reference/reference.rst:1735
+#: ../../../doc/en/reference/reference.rst:1733
+#: ../../../doc/en/reference/reference.rst:1740
 msgid ""
 "[pytest]\n"
 "max_warnings = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1740
+#: ../../../doc/en/reference/reference.rst:1745
 msgid ""
 "Note that :confval:`filtered warnings <filterwarnings>` do not count toward "
 "this maximum total."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1742
+#: ../../../doc/en/reference/reference.rst:1747
 msgid "Can also be set via the :option:`--max-warnings` command-line option."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1751
+#: ../../../doc/en/reference/reference.rst:1756
 msgid "Configures how durations are recorded into the JUnit XML report:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1753
+#: ../../../doc/en/reference/reference.rst:1758
 msgid ""
 "``total``: duration times reported include setup, call, and teardown times."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1754
+#: ../../../doc/en/reference/reference.rst:1759
 msgid ""
 "``call``: duration times reported include only call times, excluding setup "
 "and teardown."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1758
+#: ../../../doc/en/reference/reference.rst:1763
 msgid ""
 "[pytest]\n"
 "junit_duration_report = \"call\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1765
+#: ../../../doc/en/reference/reference.rst:1770
 msgid ""
 "[pytest]\n"
 "junit_duration_report = call"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1776
+#: ../../../doc/en/reference/reference.rst:1781
 msgid "Default changed to ``xunit2``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1779
+#: ../../../doc/en/reference/reference.rst:1784
 msgid ""
 "Configures the format of the generated JUnit XML file. The possible options "
 "are:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1781
+#: ../../../doc/en/reference/reference.rst:1786
 msgid ""
 "``xunit1`` (or ``legacy``): produces old style output, compatible with the "
 "xunit 1.0 format."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1782
+#: ../../../doc/en/reference/reference.rst:1787
 msgid ""
 "``xunit2``: produces `xunit 2.0 style output <https://github.com/jenkinsci/"
 "xunit-plugin/blob/xunit-2.3.2/src/main/resources/org/jenkinsci/plugins/xunit/"
@@ -10109,144 +10137,144 @@ msgid ""
 "latest Jenkins versions."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1786
+#: ../../../doc/en/reference/reference.rst:1791
 msgid ""
 "[pytest]\n"
 "junit_family = \"xunit2\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1793
+#: ../../../doc/en/reference/reference.rst:1798
 msgid ""
 "[pytest]\n"
 "junit_family = xunit2"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1805
+#: ../../../doc/en/reference/reference.rst:1810
 msgid ""
 "If ``junit_logging != \"no\"``, configures if the captured output should be "
 "written to the JUnit XML file for **passing** tests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1810
+#: ../../../doc/en/reference/reference.rst:1815
 msgid ""
 "[pytest]\n"
 "junit_log_passing_tests = false"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1817
+#: ../../../doc/en/reference/reference.rst:1822
 msgid ""
 "[pytest]\n"
 "junit_log_passing_tests = False"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1828
+#: ../../../doc/en/reference/reference.rst:1833
 msgid "``log``, ``all``, ``out-err`` options added."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1831
+#: ../../../doc/en/reference/reference.rst:1836
 msgid ""
 "Configures if captured output should be written to the JUnit XML file. Valid "
 "values are:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1833
+#: ../../../doc/en/reference/reference.rst:1838
 msgid "``log``: write only ``logging`` captured output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1834
+#: ../../../doc/en/reference/reference.rst:1839
 msgid "``system-out``: write captured ``stdout`` contents."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1835
+#: ../../../doc/en/reference/reference.rst:1840
 msgid "``system-err``: write captured ``stderr`` contents."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1836
+#: ../../../doc/en/reference/reference.rst:1841
 msgid "``out-err``: write both captured ``stdout`` and ``stderr`` contents."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1837
+#: ../../../doc/en/reference/reference.rst:1842
 msgid ""
 "``all``: write captured ``logging``, ``stdout`` and ``stderr`` contents."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1838
+#: ../../../doc/en/reference/reference.rst:1843
 msgid "``no``: no captured output is written."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1842
+#: ../../../doc/en/reference/reference.rst:1847
 msgid ""
 "[pytest]\n"
 "junit_logging = \"system-out\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1849
+#: ../../../doc/en/reference/reference.rst:1854
 msgid ""
 "[pytest]\n"
 "junit_logging = system-out"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1859
+#: ../../../doc/en/reference/reference.rst:1864
 msgid ""
 "To set the name of the root test suite xml item, you can configure the "
 "``junit_suite_name`` option in your config file:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1863
+#: ../../../doc/en/reference/reference.rst:1868
 msgid ""
 "[pytest]\n"
 "junit_suite_name = \"my_suite\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1870
+#: ../../../doc/en/reference/reference.rst:1875
 msgid ""
 "[pytest]\n"
 "junit_suite_name = my_suite"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1879
+#: ../../../doc/en/reference/reference.rst:1884
 msgid ""
 "Added support for specifying the value as a boolean or an integer in TOML "
 "configuration."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1882
+#: ../../../doc/en/reference/reference.rst:1887
 msgid "Allow selective auto-indentation of multiline log messages."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1884
+#: ../../../doc/en/reference/reference.rst:1889
 msgid ""
 "Supports command line option :option:`--log-auto-indent=[value]` and config "
 "option ``log_auto_indent = [value]`` to set the auto-indentation behavior "
 "for all logging."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1888
+#: ../../../doc/en/reference/reference.rst:1893
 msgid "``[value]`` can be:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1889
+#: ../../../doc/en/reference/reference.rst:1894
 msgid "\"True\" or \"On\" - Dynamically auto-indent multiline log messages"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1890
+#: ../../../doc/en/reference/reference.rst:1895
 msgid ""
 "\"False\" or \"Off\" or \"0\" - Do not auto-indent multiline log messages"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1891
+#: ../../../doc/en/reference/reference.rst:1896
 msgid ""
 "\"[positive integer]\" - auto-indent multiline log messages by [value] spaces"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1895
-#: ../../../doc/en/reference/reference.rst:1902
+#: ../../../doc/en/reference/reference.rst:1900
+#: ../../../doc/en/reference/reference.rst:1907
 msgid ""
 "[pytest]\n"
 "log_auto_indent = false"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1907
+#: ../../../doc/en/reference/reference.rst:1912
 msgid ""
 "Supports passing kwarg ``extra={\"auto_indent\": [value]}`` to calls to "
 "``logging.log()`` to specify auto-indentation behavior for a specific entry "
@@ -10254,222 +10282,222 @@ msgid ""
 "line or in the config."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1916
+#: ../../../doc/en/reference/reference.rst:1921
 msgid ""
 "Enable log display during test run (also known as :ref:`\"live logging\" "
 "<live_logs>`)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1920
-#: ../../../doc/en/reference/reference.rst:1927
+#: ../../../doc/en/reference/reference.rst:1925
+#: ../../../doc/en/reference/reference.rst:1932
 msgid ""
 "[pytest]\n"
 "log_cli = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1936
+#: ../../../doc/en/reference/reference.rst:1941
 msgid ""
 "Sets a :py:func:`time.strftime`-compatible string that will be used when "
 "formatting dates for live logging."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1940
+#: ../../../doc/en/reference/reference.rst:1945
 msgid ""
 "[pytest]\n"
 "log_cli_date_format = \"%Y-%m-%d %H:%M:%S\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1947
+#: ../../../doc/en/reference/reference.rst:1952
 msgid ""
 "[pytest]\n"
 "log_cli_date_format = %Y-%m-%d %H:%M:%S"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1952
-#: ../../../doc/en/reference/reference.rst:1974
-#: ../../../doc/en/reference/reference.rst:2003
+#: ../../../doc/en/reference/reference.rst:1957
+#: ../../../doc/en/reference/reference.rst:1979
+#: ../../../doc/en/reference/reference.rst:2008
 msgid "For more information, see :ref:`live_logs`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1958
+#: ../../../doc/en/reference/reference.rst:1963
 msgid ""
 "Sets a :py:mod:`logging`-compatible string used to format live logging "
 "messages."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1962
+#: ../../../doc/en/reference/reference.rst:1967
 msgid ""
 "[pytest]\n"
 "log_cli_format = \"%(asctime)s %(levelname)s %(message)s\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1969
+#: ../../../doc/en/reference/reference.rst:1974
 msgid ""
 "[pytest]\n"
 "log_cli_format = %(asctime)s %(levelname)s %(message)s"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1984
+#: ../../../doc/en/reference/reference.rst:1989
 msgid ""
 "Sets the minimum log message level that should be captured for live logging. "
 "The integer value or the names of the levels can be used."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1989
+#: ../../../doc/en/reference/reference.rst:1994
 msgid ""
 "[pytest]\n"
 "log_cli_level = \"INFO\"\n"
 "log_cli_level = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:1997
+#: ../../../doc/en/reference/reference.rst:2002
 msgid ""
 "[pytest]\n"
 "log_cli_level = INFO\n"
 "log_cli_level = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2010
+#: ../../../doc/en/reference/reference.rst:2015
 msgid ""
 "Sets a :py:func:`time.strftime`-compatible string that will be used when "
 "formatting dates for logging capture."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2014
+#: ../../../doc/en/reference/reference.rst:2019
 msgid ""
 "[pytest]\n"
 "log_date_format = \"%Y-%m-%d %H:%M:%S\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2021
+#: ../../../doc/en/reference/reference.rst:2026
 msgid ""
 "[pytest]\n"
 "log_date_format = %Y-%m-%d %H:%M:%S"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2026
-#: ../../../doc/en/reference/reference.rst:2049
-#: ../../../doc/en/reference/reference.rst:2072
-#: ../../../doc/en/reference/reference.rst:2094
-#: ../../../doc/en/reference/reference.rst:2122
-#: ../../../doc/en/reference/reference.rst:2146
-#: ../../../doc/en/reference/reference.rst:2169
-#: ../../../doc/en/reference/reference.rst:2199
+#: ../../../doc/en/reference/reference.rst:2031
+#: ../../../doc/en/reference/reference.rst:2054
+#: ../../../doc/en/reference/reference.rst:2077
+#: ../../../doc/en/reference/reference.rst:2099
+#: ../../../doc/en/reference/reference.rst:2127
+#: ../../../doc/en/reference/reference.rst:2151
+#: ../../../doc/en/reference/reference.rst:2174
+#: ../../../doc/en/reference/reference.rst:2204
 msgid "For more information, see :ref:`logging`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2032
+#: ../../../doc/en/reference/reference.rst:2037
 msgid ""
 "Sets a file name relative to the current working directory where log "
 "messages should be written to, in addition to the other logging facilities "
 "that are active."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2037
+#: ../../../doc/en/reference/reference.rst:2042
 msgid ""
 "[pytest]\n"
 "log_file = \"logs/pytest-logs.txt\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2044
+#: ../../../doc/en/reference/reference.rst:2049
 msgid ""
 "[pytest]\n"
 "log_file = logs/pytest-logs.txt"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2056
+#: ../../../doc/en/reference/reference.rst:2061
 msgid ""
 "Sets a :py:func:`time.strftime`-compatible string that will be used when "
 "formatting dates for the logging file."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2060
+#: ../../../doc/en/reference/reference.rst:2065
 msgid ""
 "[pytest]\n"
 "log_file_date_format = \"%Y-%m-%d %H:%M:%S\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2067
+#: ../../../doc/en/reference/reference.rst:2072
 msgid ""
 "[pytest]\n"
 "log_file_date_format = %Y-%m-%d %H:%M:%S"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2078
+#: ../../../doc/en/reference/reference.rst:2083
 msgid ""
 "Sets a :py:mod:`logging`-compatible string used to format logging messages "
 "redirected to the logging file."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2082
+#: ../../../doc/en/reference/reference.rst:2087
 msgid ""
 "[pytest]\n"
 "log_file_format = \"%(asctime)s %(levelname)s %(message)s\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2089
+#: ../../../doc/en/reference/reference.rst:2094
 msgid ""
 "[pytest]\n"
 "log_file_format = %(asctime)s %(levelname)s %(message)s"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2103
+#: ../../../doc/en/reference/reference.rst:2108
 msgid ""
 "Sets the minimum log message level that should be captured for the logging "
 "file. The integer value or the names of the levels can be used."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2108
+#: ../../../doc/en/reference/reference.rst:2113
 msgid ""
 "[pytest]\n"
 "log_file_level = \"INFO\"\n"
 "log_file_level = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2116
+#: ../../../doc/en/reference/reference.rst:2121
 msgid ""
 "[pytest]\n"
 "log_file_level = INFO\n"
 "log_file_level = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2129
+#: ../../../doc/en/reference/reference.rst:2134
 msgid ""
 "Sets the mode that the logging file is opened with. The options are "
 "``\"w\"`` to recreate the file or ``\"a\"`` to append to the file."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2134
+#: ../../../doc/en/reference/reference.rst:2139
 msgid ""
 "[pytest]\n"
 "log_file_mode = \"a\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2141
+#: ../../../doc/en/reference/reference.rst:2146
 msgid ""
 "[pytest]\n"
 "log_file_mode = a"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2153
+#: ../../../doc/en/reference/reference.rst:2158
 msgid ""
 "Sets a :py:mod:`logging`-compatible string used to format captured logging "
 "messages."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2157
+#: ../../../doc/en/reference/reference.rst:2162
 msgid ""
 "[pytest]\n"
 "log_format = \"%(asctime)s %(levelname)s %(message)s\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2164
+#: ../../../doc/en/reference/reference.rst:2169
 msgid ""
 "[pytest]\n"
 "log_format = %(asctime)s %(levelname)s %(message)s"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2178
+#: ../../../doc/en/reference/reference.rst:2183
 msgid ""
 "Sets the minimum log message level that should be captured for logging "
 "capture. Not set by default, so it depends on the root/parent log handler's "
@@ -10477,41 +10505,41 @@ msgid ""
 "or the names of the levels can be used."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2185
+#: ../../../doc/en/reference/reference.rst:2190
 msgid ""
 "[pytest]\n"
 "log_level = \"INFO\"\n"
 "log_level = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2193
+#: ../../../doc/en/reference/reference.rst:2198
 msgid ""
 "[pytest]\n"
 "log_level = INFO\n"
 "log_level = 10"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2205
+#: ../../../doc/en/reference/reference.rst:2210
 msgid ""
 "When the :confval:`strict_markers` configuration option is set, only known "
 "markers - defined in code by core pytest or some plugin - are allowed."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2208
+#: ../../../doc/en/reference/reference.rst:2213
 msgid ""
 "You can list additional markers in this setting to add them to the "
 "whitelist, in which case you probably want to set :confval:`strict_markers` "
 "to ``true`` to avoid future regressions:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2214
+#: ../../../doc/en/reference/reference.rst:2219
 msgid ""
 "[pytest]\n"
 "addopts = [\"--strict-markers\"]\n"
 "markers = [\"slow\", \"serial\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2222
+#: ../../../doc/en/reference/reference.rst:2227
 msgid ""
 "[pytest]\n"
 "strict_markers = true\n"
@@ -10520,23 +10548,23 @@ msgid ""
 "    serial"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2234
+#: ../../../doc/en/reference/reference.rst:2239
 msgid "Specifies a minimal pytest version required for running tests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2238
+#: ../../../doc/en/reference/reference.rst:2243
 msgid ""
 "[pytest]\n"
 "minversion = \"3.0\"  # will fail if we run with pytest-2.8"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2245
+#: ../../../doc/en/reference/reference.rst:2250
 msgid ""
 "[pytest]\n"
 "minversion = 3.0  # will fail if we run with pytest-2.8"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2255
+#: ../../../doc/en/reference/reference.rst:2260
 msgid ""
 "Set the directory basename patterns to avoid when recursing for test "
 "discovery.  The individual (fnmatch-style) patterns are applied to the "
@@ -10544,7 +10572,7 @@ msgid ""
 "characters::"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2260
+#: ../../../doc/en/reference/reference.rst:2265
 msgid ""
 "*       matches everything\n"
 "?       matches any single character\n"
@@ -10552,31 +10580,31 @@ msgid ""
 "[!seq]  matches any char not in seq"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2265
+#: ../../../doc/en/reference/reference.rst:2270
 msgid ""
 "Setting a ``norecursedirs`` replaces the default.  Here is an example of how "
 "to avoid certain directories:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2270
+#: ../../../doc/en/reference/reference.rst:2275
 msgid ""
 "[pytest]\n"
 "norecursedirs = [\".svn\", \"_build\", \"tmp*\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2277
+#: ../../../doc/en/reference/reference.rst:2282
 msgid ""
 "[pytest]\n"
 "norecursedirs = .svn _build tmp*"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2282
+#: ../../../doc/en/reference/reference.rst:2287
 msgid ""
 "This would tell ``pytest`` to not look into typical subversion or sphinx-"
 "build directories or into any ``tmp`` prefixed directory."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2285
+#: ../../../doc/en/reference/reference.rst:2290
 msgid ""
 "Additionally, ``pytest`` will attempt to intelligently identify and ignore a "
 "virtualenv.  Any directory deemed to be the root of a virtual environment "
@@ -10587,7 +10615,7 @@ msgid ""
 "``norecursedirs`` in addition to using the ``--collect-in-virtualenv`` flag."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2299
+#: ../../../doc/en/reference/reference.rst:2304
 msgid ""
 "One or more name prefixes or glob-style patterns determining which classes "
 "are considered for test collection. Search for multiple glob patterns by "
@@ -10596,49 +10624,49 @@ msgid ""
 "collect tests from classes that end in ``Suite``:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2307
+#: ../../../doc/en/reference/reference.rst:2312
 msgid ""
 "[pytest]\n"
 "python_classes = [\"*Suite\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2314
+#: ../../../doc/en/reference/reference.rst:2319
 msgid ""
 "[pytest]\n"
 "python_classes = *Suite"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2319
+#: ../../../doc/en/reference/reference.rst:2324
 msgid ""
 "Note that ``unittest.TestCase`` derived classes are always collected "
 "regardless of this option, as ``unittest``'s own collection framework is "
 "used to collect those tests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2328
+#: ../../../doc/en/reference/reference.rst:2333
 msgid ""
 "One or more Glob-style file patterns determining which python files are "
 "considered as test modules. Search for multiple glob patterns by adding a "
 "space between patterns:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2334
+#: ../../../doc/en/reference/reference.rst:2339
 msgid ""
 "[pytest]\n"
 "python_files = [\"test_*.py\", \"check_*.py\", \"example_*.py\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2341
+#: ../../../doc/en/reference/reference.rst:2346
 msgid ""
 "[pytest]\n"
 "python_files = test_*.py check_*.py example_*.py"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2346
+#: ../../../doc/en/reference/reference.rst:2351
 msgid "Or one per line:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2348
+#: ../../../doc/en/reference/reference.rst:2353
 msgid ""
 "[pytest]\n"
 "python_files =\n"
@@ -10647,7 +10675,7 @@ msgid ""
 "    example_*.py"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2362
+#: ../../../doc/en/reference/reference.rst:2367
 msgid ""
 "One or more name prefixes or glob-patterns determining which test functions "
 "and methods are considered tests. Search for multiple glob patterns by "
@@ -10656,30 +10684,30 @@ msgid ""
 "collect test functions and methods that end in ``_test``:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2370
+#: ../../../doc/en/reference/reference.rst:2375
 msgid ""
 "[pytest]\n"
 "python_functions = [\"*_test\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2377
+#: ../../../doc/en/reference/reference.rst:2382
 msgid ""
 "[pytest]\n"
 "python_functions = *_test"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2382
+#: ../../../doc/en/reference/reference.rst:2387
 msgid ""
 "Note that this has no effect on methods that live on a ``unittest.TestCase`` "
 "derived class, as ``unittest``'s own collection framework is used to collect "
 "those tests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2386
+#: ../../../doc/en/reference/reference.rst:2391
 msgid "See :ref:`change naming conventions` for more detailed examples."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2392
+#: ../../../doc/en/reference/reference.rst:2397
 msgid ""
 "Sets list of directories that should be added to the python search path. "
 "Directories will be added to the head of :data:`sys.path`. Similar to "
@@ -10689,19 +10717,19 @@ msgid ""
 "the duration of the test session."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2401
+#: ../../../doc/en/reference/reference.rst:2406
 msgid ""
 "[pytest]\n"
 "pythonpath = [\"src1\", \"src2\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2408
+#: ../../../doc/en/reference/reference.rst:2413
 msgid ""
 "[pytest]\n"
 "pythonpath = src1 src2"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2417
+#: ../../../doc/en/reference/reference.rst:2422
 msgid ""
 "A space separated list of plugins that must be present for pytest to run. "
 "Plugins can be listed with or without version specifiers directly following "
@@ -10709,53 +10737,53 @@ msgid ""
 "If any one of the plugins is not found, emit an error."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2424
+#: ../../../doc/en/reference/reference.rst:2429
 msgid ""
 "[pytest]\n"
 "required_plugins = [\"pytest-django>=3.0.0,<4.0.0\", \"pytest-html\", "
 "\"pytest-xdist>=1.0.0\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2431
+#: ../../../doc/en/reference/reference.rst:2436
 msgid ""
 "[pytest]\n"
 "required_plugins = pytest-django>=3.0.0,<4.0.0 pytest-html pytest-"
 "xdist>=1.0.0"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2441
+#: ../../../doc/en/reference/reference.rst:2446
 msgid ""
 "If set to ``true``, enable \"strict mode\", which enables the following "
 "options:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2443
+#: ../../../doc/en/reference/reference.rst:2448
 msgid ":confval:`strict_config`"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2444
+#: ../../../doc/en/reference/reference.rst:2449
 msgid ":confval:`strict_markers`"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2445
+#: ../../../doc/en/reference/reference.rst:2450
 msgid ":confval:`strict_parametrization_ids`"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2446
+#: ../../../doc/en/reference/reference.rst:2451
 msgid ":confval:`strict_xfail`"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2448
+#: ../../../doc/en/reference/reference.rst:2453
 msgid "Plugins may also enable their own strictness options."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2450
+#: ../../../doc/en/reference/reference.rst:2455
 msgid ""
 "If you explicitly set an individual strictness option, it takes precedence "
 "over ``strict``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2453
+#: ../../../doc/en/reference/reference.rst:2458
 msgid ""
 "If pytest adds new strictness options in the future, they will also be "
 "enabled in strict mode. Therefore, you should only enable strict mode if you "
@@ -10763,76 +10791,76 @@ msgid ""
 "new strictness options as they are added."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2459
-#: ../../../doc/en/reference/reference.rst:2466
+#: ../../../doc/en/reference/reference.rst:2464
+#: ../../../doc/en/reference/reference.rst:2471
 msgid ""
 "[pytest]\n"
 "strict = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2478
+#: ../../../doc/en/reference/reference.rst:2483
 msgid ""
 "If set to ``true``, any warnings encountered while parsing the ``pytest`` "
 "section of the configuration file will raise errors."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2482
-#: ../../../doc/en/reference/reference.rst:2489
+#: ../../../doc/en/reference/reference.rst:2487
+#: ../../../doc/en/reference/reference.rst:2494
 msgid ""
 "[pytest]\n"
 "strict_config = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2494
-#: ../../../doc/en/reference/reference.rst:2520
-#: ../../../doc/en/reference/reference.rst:2546
-#: ../../../doc/en/reference/reference.rst:2597
+#: ../../../doc/en/reference/reference.rst:2499
+#: ../../../doc/en/reference/reference.rst:2525
+#: ../../../doc/en/reference/reference.rst:2551
+#: ../../../doc/en/reference/reference.rst:2602
 msgid "You can also enable this option via the :confval:`strict` option."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2501
+#: ../../../doc/en/reference/reference.rst:2506
 msgid ""
 "If set to ``true``, markers not registered in the ``markers`` section of the "
 "configuration file will raise errors."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2503
+#: ../../../doc/en/reference/reference.rst:2508
 msgid ""
 "This applies both to markers applied to tests (e.g. ``@pytest.mark.slow``) "
 "and to marker names used in :option:`-m` expressions."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2508
-#: ../../../doc/en/reference/reference.rst:2515
+#: ../../../doc/en/reference/reference.rst:2513
+#: ../../../doc/en/reference/reference.rst:2520
 msgid ""
 "[pytest]\n"
 "strict_markers = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2527
+#: ../../../doc/en/reference/reference.rst:2532
 msgid ""
 "If set to ``true``, pytest emits an error if it detects non-unique parameter "
 "set IDs."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2529
+#: ../../../doc/en/reference/reference.rst:2534
 msgid ""
 "If not set, pytest automatically handles this by adding `0`, `1`, ... to "
 "duplicate IDs, making them unique."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2534
-#: ../../../doc/en/reference/reference.rst:2541
+#: ../../../doc/en/reference/reference.rst:2539
+#: ../../../doc/en/reference/reference.rst:2546
 msgid ""
 "[pytest]\n"
 "strict_parametrization_ids = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2548
+#: ../../../doc/en/reference/reference.rst:2553
 msgid "For example,"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2550
+#: ../../../doc/en/reference/reference.rst:2555
 msgid ""
 "import pytest\n"
 "\n"
@@ -10842,19 +10870,19 @@ msgid ""
 "    assert letter.isascii()"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2559
+#: ../../../doc/en/reference/reference.rst:2564
 msgid ""
 "will emit an error because both cases (parameter sets) have the same auto-"
 "generated ID \"a\"."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2561
+#: ../../../doc/en/reference/reference.rst:2566
 msgid ""
 "To fix the error, if you decide to keep the duplicates, explicitly assign "
 "unique IDs:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2563
+#: ../../../doc/en/reference/reference.rst:2568
 msgid ""
 "import pytest\n"
 "\n"
@@ -10864,33 +10892,33 @@ msgid ""
 "    assert letter.isascii()"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2572
+#: ../../../doc/en/reference/reference.rst:2577
 msgid ""
 "See :func:`parametrize <pytest.Metafunc.parametrize>` "
 "and :func:`pytest.param` for other ways to set IDs."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2579
+#: ../../../doc/en/reference/reference.rst:2584
 msgid ""
 "If set to ``true``, tests marked with ``@pytest.mark.xfail`` that actually "
 "succeed will by default fail the test suite. For more information, "
 "see :ref:`xfail strict tutorial`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2585
-#: ../../../doc/en/reference/reference.rst:2592
+#: ../../../doc/en/reference/reference.rst:2590
+#: ../../../doc/en/reference/reference.rst:2597
 msgid ""
 "[pytest]\n"
 "strict_xfail = true"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2599
+#: ../../../doc/en/reference/reference.rst:2604
 msgid ""
 "Renamed from ``xfail_strict`` to ``strict_xfail``. ``xfail_strict`` is "
 "accepted as an alias for ``strict_xfail``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2607
+#: ../../../doc/en/reference/reference.rst:2612
 msgid ""
 "Sets list of directories that should be searched for tests when no specific "
 "directories, files or test ids are given in the command line when executing "
@@ -10898,208 +10926,208 @@ msgid ""
 "use shell-style wildcards, including the recursive ``**`` pattern."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2613
+#: ../../../doc/en/reference/reference.rst:2618
 msgid ""
 "Useful when all project tests are in a known location to speed up test "
 "collection and to avoid picking up undesired tests by accident."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2618
+#: ../../../doc/en/reference/reference.rst:2623
 msgid ""
 "[pytest]\n"
 "testpaths = [\"testing\", \"doc\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2625
+#: ../../../doc/en/reference/reference.rst:2630
 msgid ""
 "[pytest]\n"
 "testpaths = testing doc"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2630
+#: ../../../doc/en/reference/reference.rst:2635
 msgid "This configuration means that executing:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2632
+#: ../../../doc/en/reference/reference.rst:2637
 msgid "pytest"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2636
+#: ../../../doc/en/reference/reference.rst:2641
 msgid "has the same practical effects as executing:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2638
+#: ../../../doc/en/reference/reference.rst:2643
 msgid "pytest testing doc"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2649
+#: ../../../doc/en/reference/reference.rst:2654
 msgid ""
 "How many sessions should pytest keep the `tmp_path` directories, according "
 "to :confval:`tmp_path_retention_policy`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2654
-#: ../../../doc/en/reference/reference.rst:2661
+#: ../../../doc/en/reference/reference.rst:2659
+#: ../../../doc/en/reference/reference.rst:2666
 msgid ""
 "[pytest]\n"
 "tmp_path_retention_count = 3"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2671
+#: ../../../doc/en/reference/reference.rst:2676
 msgid ""
 "Controls which directories created by the `tmp_path` fixture are kept "
 "around, based on test outcome."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2674
+#: ../../../doc/en/reference/reference.rst:2679
 msgid "`all`: retains directories for all tests, regardless of the outcome."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2675
+#: ../../../doc/en/reference/reference.rst:2680
 msgid ""
 "`failed`: retains directories only for tests with outcome `error` or "
 "`failed`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2676
+#: ../../../doc/en/reference/reference.rst:2681
 msgid ""
 "`none`: directories are always removed after each test ends, regardless of "
 "the outcome."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2680
+#: ../../../doc/en/reference/reference.rst:2685
 msgid ""
 "[pytest]\n"
 "tmp_path_retention_policy = \"all\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2687
+#: ../../../doc/en/reference/reference.rst:2692
 msgid ""
 "[pytest]\n"
 "tmp_path_retention_policy = all"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2697
+#: ../../../doc/en/reference/reference.rst:2702
 msgid ""
 "Controls maximum number of characters to truncate assertion message contents."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2699
+#: ../../../doc/en/reference/reference.rst:2704
 msgid "Setting value to ``0`` disables the character limit for truncation."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2703
-#: ../../../doc/en/reference/reference.rst:2710
+#: ../../../doc/en/reference/reference.rst:2708
+#: ../../../doc/en/reference/reference.rst:2715
 msgid ""
 "[pytest]\n"
 "truncation_limit_chars = 640"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2715
-#: ../../../doc/en/reference/reference.rst:2744
+#: ../../../doc/en/reference/reference.rst:2720
+#: ../../../doc/en/reference/reference.rst:2749
 msgid ""
 "pytest truncates the assert messages to a certain limit by default to "
 "prevent comparison with large data to overload the console output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2719
-#: ../../../doc/en/reference/reference.rst:2748
+#: ../../../doc/en/reference/reference.rst:2724
+#: ../../../doc/en/reference/reference.rst:2753
 msgid ""
 "If pytest detects it is :ref:`running on CI <ci-pipelines>`, truncation is "
 "disabled automatically."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2726
+#: ../../../doc/en/reference/reference.rst:2731
 msgid ""
 "Controls maximum number of lines to truncate assertion message contents."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2728
+#: ../../../doc/en/reference/reference.rst:2733
 msgid "Setting value to ``0`` disables the lines limit for truncation."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2732
-#: ../../../doc/en/reference/reference.rst:2739
+#: ../../../doc/en/reference/reference.rst:2737
+#: ../../../doc/en/reference/reference.rst:2744
 msgid ""
 "[pytest]\n"
 "truncation_limit_lines = 8"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2754
+#: ../../../doc/en/reference/reference.rst:2759
 msgid ""
 "List of fixtures that will be applied to all test functions; this is "
 "semantically the same as applying the ``@pytest.mark.usefixtures`` marker to "
 "all test functions."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2760
+#: ../../../doc/en/reference/reference.rst:2765
 msgid ""
 "[pytest]\n"
 "usefixtures = [\"clean_db\"]"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2767
+#: ../../../doc/en/reference/reference.rst:2772
 msgid ""
 "[pytest]\n"
 "usefixtures =\n"
 "    clean_db"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2781
+#: ../../../doc/en/reference/reference.rst:2786
 msgid ""
 "Set a verbosity level specifically for assertion related output, overriding "
 "the application wide level."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2797
-#: ../../../doc/en/reference/reference.rst:2852
-#: ../../../doc/en/reference/reference.rst:2880
+#: ../../../doc/en/reference/reference.rst:2802
+#: ../../../doc/en/reference/reference.rst:2857
+#: ../../../doc/en/reference/reference.rst:2885
 msgid ""
 "A special value of ``\"auto\"`` can be used to explicitly use the global "
 "verbosity level."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2804
+#: ../../../doc/en/reference/reference.rst:2809
 msgid "Set how pytest renders diffs for string equality assertions."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2806
+#: ../../../doc/en/reference/reference.rst:2811
 msgid "Supported values are:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2808
+#: ../../../doc/en/reference/reference.rst:2813
 msgid "``ndiff``: use the inline diff rendering markers."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2809
+#: ../../../doc/en/reference/reference.rst:2814
 msgid ""
 "``block``: render each string in separate ``Left:`` and ``Right:`` blocks."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2813
+#: ../../../doc/en/reference/reference.rst:2818
 msgid ""
 "[pytest]\n"
 "assertion_text_diff_style = \"block\""
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2820
+#: ../../../doc/en/reference/reference.rst:2825
 msgid ""
 "[pytest]\n"
 "assertion_text_diff_style = block"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2833
+#: ../../../doc/en/reference/reference.rst:2838
 msgid "Set the verbosity level specifically for **passed** subtests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2837
-#: ../../../doc/en/reference/reference.rst:2844
+#: ../../../doc/en/reference/reference.rst:2842
+#: ../../../doc/en/reference/reference.rst:2849
 msgid ""
 "[pytest]\n"
 "verbosity_subtests = 1"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2849
+#: ../../../doc/en/reference/reference.rst:2854
 msgid ""
 "A value of ``1`` or higher will show output for **passed** subtests "
 "(**failed** subtests are always reported). Passed subtests output can be "
@@ -11107,45 +11135,45 @@ msgid ""
 "line option."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2854
+#: ../../../doc/en/reference/reference.rst:2859
 msgid "See also: :ref:`subtests`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2864
+#: ../../../doc/en/reference/reference.rst:2869
 msgid ""
 "Set a verbosity level specifically for test case execution related output, "
 "overriding the application wide level."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2868
-#: ../../../doc/en/reference/reference.rst:2875
+#: ../../../doc/en/reference/reference.rst:2873
+#: ../../../doc/en/reference/reference.rst:2880
 msgid ""
 "[pytest]\n"
 "verbosity_test_cases = 2"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2886
+#: ../../../doc/en/reference/reference.rst:2891
 msgid "Command-line Flags"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2888
+#: ../../../doc/en/reference/reference.rst:2893
 msgid ""
 "This section documents all command-line options provided by pytest's core "
 "plugins."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2892
+#: ../../../doc/en/reference/reference.rst:2897
 msgid ""
 "External plugins can add their own command-line options. This reference "
 "documents only the options from pytest's core plugins. To see all available "
 "options including those from installed plugins, run ``pytest --help``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2897
+#: ../../../doc/en/reference/reference.rst:2902
 msgid "Test Selection"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2901
+#: ../../../doc/en/reference/reference.rst:2906
 msgid ""
 "Only run tests which match the given keyword expression. An expression is "
 "made of names combined with ``and``, ``or``, ``not`` and parentheses. Each "
@@ -11153,7 +11181,7 @@ msgid ""
 "keywords."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2907
+#: ../../../doc/en/reference/reference.rst:2912
 msgid ""
 "pytest -k \"test_method or test_other\"  # matches keywords containing "
 "'test_method' OR 'test_other'\n"
@@ -11162,48 +11190,48 @@ msgid ""
 "pytest -k \"not test_method and not test_other\"  # excludes both"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2911
+#: ../../../doc/en/reference/reference.rst:2916
 msgid "The keywords of a test are:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2913
+#: ../../../doc/en/reference/reference.rst:2918
 msgid "its own name, including any parametrization id;"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2914
+#: ../../../doc/en/reference/reference.rst:2919
 msgid "the names of its parent class, module and directories;"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2915
+#: ../../../doc/en/reference/reference.rst:2920
 msgid ""
 "the names of the markers applied to it or to any of its parents, as bare "
 "names: unlike :option:`-m`, ``-k`` matches them as substrings and cannot "
 "match their arguments;"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2917
+#: ../../../doc/en/reference/reference.rst:2922
 msgid ""
 "attributes assigned directly to the test function, as in the legacy "
 "``test_func.slow = True`` style;"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2918
+#: ../../../doc/en/reference/reference.rst:2923
 msgid ""
 "any names added to the :attr:`~_pytest.nodes.Node.extra_keyword_matches` set "
 "of it or of a parent."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2920
+#: ../../../doc/en/reference/reference.rst:2925
 msgid "See :ref:`keyword expressions` for more information and examples."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2924
+#: ../../../doc/en/reference/reference.rst:2929
 msgid ""
 "Only run tests matching given mark expression. Supports ``and``, ``or``, and "
 "``not`` operators."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2929
+#: ../../../doc/en/reference/reference.rst:2934
 msgid ""
 "pytest -m slow                   # run tests marked with @pytest.mark.slow\n"
 "pytest -m \"not slow\"             # run tests NOT marked slow\n"
@@ -11212,524 +11240,524 @@ msgid ""
 "argument"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2934
+#: ../../../doc/en/reference/reference.rst:2939
 msgid "Marker names are matched exactly and case-sensitively."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2936
+#: ../../../doc/en/reference/reference.rst:2941
 msgid "See :ref:`mark` for more information on markers."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2940
+#: ../../../doc/en/reference/reference.rst:2945
 msgid ""
 "Show all available markers (builtin, plugin, and per-project markers defined "
 "in configuration)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2943
+#: ../../../doc/en/reference/reference.rst:2948
 msgid "Test Execution Control"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2947
+#: ../../../doc/en/reference/reference.rst:2952
 msgid "Exit instantly on first error or failed test."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2951
+#: ../../../doc/en/reference/reference.rst:2956
 msgid ""
 "Exit after first ``num`` failures or errors. Useful for CI environments "
 "where you want to fail fast but see a few failures."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2956
+#: ../../../doc/en/reference/reference.rst:2961
 msgid ""
 "Rerun only the tests that failed at the last run. If no tests failed (or no "
 "cached data exists), all tests are run. See also :confval:`cache_dir` "
 "and :ref:`cache`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2962
+#: ../../../doc/en/reference/reference.rst:2967
 msgid ""
 "Run all tests, but run the last failures first. This may re-order tests and "
 "thus lead to repeated fixture setup/teardown."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2967
+#: ../../../doc/en/reference/reference.rst:2972
 msgid ""
 "Run tests from new files first, then the rest of the tests sorted by file "
 "modification time."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2971
+#: ../../../doc/en/reference/reference.rst:2976
 msgid ""
 "Exit on test failure and continue from last failing test next time. Useful "
 "for fixing multiple test failures one at a time."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2974
+#: ../../../doc/en/reference/reference.rst:2979
 msgid "See :ref:`cache stepwise` for more information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2978
+#: ../../../doc/en/reference/reference.rst:2983
 msgid ""
 "Ignore the first failing test but stop on the next failing test. Implicitly "
 "enables :option:`--stepwise`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2983
+#: ../../../doc/en/reference/reference.rst:2988
 msgid ""
 "Resets stepwise state, restarting the stepwise workflow. Implicitly "
 "enables :option:`--stepwise`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2988
+#: ../../../doc/en/reference/reference.rst:2993
 msgid ""
 "With :option:`--last-failed`, determines whether to execute tests when there "
 "are no previously known failures or when no cached ``lastfailed`` data was "
 "found."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2990
+#: ../../../doc/en/reference/reference.rst:2995
 msgid "``all`` (default): runs the full test suite again"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2991
+#: ../../../doc/en/reference/reference.rst:2996
 msgid ""
 "``none``: just emits a message about no known failures and exits successfully"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:2995
+#: ../../../doc/en/reference/reference.rst:3000
 msgid ""
 "Report the results of xfail tests as if they were not marked. Useful for "
 "debugging xfailed tests. See :ref:`xfail`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3000
+#: ../../../doc/en/reference/reference.rst:3005
 msgid "Collection"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3004
+#: ../../../doc/en/reference/reference.rst:3009
 msgid ""
 "Only collect tests, don't execute them. Shows which tests would be collected "
 "and run."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3009
+#: ../../../doc/en/reference/reference.rst:3014
 msgid ""
 "Try to interpret all arguments as Python packages. Useful for running tests "
 "of installed packages::"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3012
+#: ../../../doc/en/reference/reference.rst:3017
 msgid "pytest --pyargs pkg.testing"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3016
+#: ../../../doc/en/reference/reference.rst:3021
 msgid ""
 "Ignore path during collection (multi-allowed). Can be specified multiple "
 "times."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3021
+#: ../../../doc/en/reference/reference.rst:3026
 msgid ""
 "Ignore path pattern during collection (multi-allowed). Supports glob "
 "patterns."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3026
+#: ../../../doc/en/reference/reference.rst:3031
 msgid "Deselect item (via node id prefix) during collection (multi-allowed)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3030
+#: ../../../doc/en/reference/reference.rst:3035
 msgid "Only load ``conftest.py`` files relative to specified directory."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3034
+#: ../../../doc/en/reference/reference.rst:3039
 msgid "Don't load any ``conftest.py`` files."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3038
+#: ../../../doc/en/reference/reference.rst:3043
 msgid "Keep duplicate tests. By default, pytest removes duplicate test items."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3042
+#: ../../../doc/en/reference/reference.rst:3047
 msgid ""
 "Don't ignore tests in a local virtualenv directory. By default, pytest skips "
 "tests in virtualenv directories."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3047
+#: ../../../doc/en/reference/reference.rst:3052
 msgid "Force test execution even if collection errors occur."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3051
+#: ../../../doc/en/reference/reference.rst:3056
 msgid ""
 "Prepend/append to sys.path when importing test modules and conftest files."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3053
+#: ../../../doc/en/reference/reference.rst:3058
 msgid "``prepend`` (default): prepend to sys.path"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3054
+#: ../../../doc/en/reference/reference.rst:3059
 msgid "``append``: append to sys.path"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3055
+#: ../../../doc/en/reference/reference.rst:3060
 msgid "``importlib``: use importlib to import test modules"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3057
+#: ../../../doc/en/reference/reference.rst:3062
 msgid "See :ref:`pythonpath` for more information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3064
+#: ../../../doc/en/reference/reference.rst:3069
 msgid ""
 "Show available fixtures, sorted by plugin appearance. Fixtures with leading "
 "``_`` are only shown with :option:`--verbose`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3069
+#: ../../../doc/en/reference/reference.rst:3074
 msgid "Show fixtures per test."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3073
+#: ../../../doc/en/reference/reference.rst:3078
 msgid "Only setup fixtures, do not execute tests. See :ref:`how-to-fixtures`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3078
+#: ../../../doc/en/reference/reference.rst:3083
 msgid "Show setup of fixtures while executing tests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3082
+#: ../../../doc/en/reference/reference.rst:3087
 msgid ""
 "Show what fixtures and tests would be executed but don't execute anything."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3085
+#: ../../../doc/en/reference/reference.rst:3090
 msgid "Debugging"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3089
+#: ../../../doc/en/reference/reference.rst:3094
 msgid ""
 "Start the interactive Python debugger on errors or KeyboardInterrupt. "
 "See :ref:`pdb-option`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3094
+#: ../../../doc/en/reference/reference.rst:3099
 msgid ""
 "Specify a custom interactive Python debugger for use with :option:`--pdb`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3098
+#: ../../../doc/en/reference/reference.rst:3103
 msgid "pytest --pdbcls=IPython.terminal.debugger:TerminalPdb"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3102
+#: ../../../doc/en/reference/reference.rst:3107
 msgid "Immediately break when running each test."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3104
+#: ../../../doc/en/reference/reference.rst:3109
 msgid "See :ref:`trace-option` for more information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3108
+#: ../../../doc/en/reference/reference.rst:3113
 msgid "Don't cut any tracebacks (default is to cut)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3110
+#: ../../../doc/en/reference/reference.rst:3115
 msgid "See :ref:`how-to-modifying-python-tb-printing` for more information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3114
+#: ../../../doc/en/reference/reference.rst:3119
 msgid ""
 "Store internal tracing debug information in this log file. This file is "
 "opened with ``'w'`` and truncated as a result, care advised. Default file "
 "name if not specified: ``pytestdebug.log``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3120
+#: ../../../doc/en/reference/reference.rst:3125
 msgid "Trace considerations of conftest.py files."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3123
+#: ../../../doc/en/reference/reference.rst:3128
 msgid "Output and Reporting"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3127
+#: ../../../doc/en/reference/reference.rst:3132
 msgid ""
 "Increase verbosity. Can be specified multiple times (e.g., ``-vv``) for even "
 "more verbose output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3130
+#: ../../../doc/en/reference/reference.rst:3135
 msgid ""
 "See :ref:`pytest.fine_grained_verbosity` for fine-grained control over "
 "verbosity."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3134
+#: ../../../doc/en/reference/reference.rst:3139
 msgid "Decrease verbosity."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3138
+#: ../../../doc/en/reference/reference.rst:3143
 msgid "Set verbosity level explicitly. Default: 0."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3142
+#: ../../../doc/en/reference/reference.rst:3147
 msgid "Show extra test summary info as specified by chars:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3144
+#: ../../../doc/en/reference/reference.rst:3149
 msgid "``f``: failed"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3145
+#: ../../../doc/en/reference/reference.rst:3150
 msgid "``E``: error"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3146
+#: ../../../doc/en/reference/reference.rst:3151
 msgid "``s``: skipped"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3147
+#: ../../../doc/en/reference/reference.rst:3152
 msgid "``x``: xfailed"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3148
+#: ../../../doc/en/reference/reference.rst:3153
 msgid "``X``: xpassed"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3149
+#: ../../../doc/en/reference/reference.rst:3154
 msgid "``p``: passed"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3150
+#: ../../../doc/en/reference/reference.rst:3155
 msgid "``P``: passed with output"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3151
+#: ../../../doc/en/reference/reference.rst:3156
 msgid "``a``: all except passed (p/P)"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3152
+#: ../../../doc/en/reference/reference.rst:3157
 msgid "``A``: all"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3153
+#: ../../../doc/en/reference/reference.rst:3158
 msgid "``w``: warnings (enabled by default)"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3154
+#: ../../../doc/en/reference/reference.rst:3159
 msgid "``N``: resets the list"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3156
+#: ../../../doc/en/reference/reference.rst:3161
 msgid "Default: ``'fE'``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3160
+#: ../../../doc/en/reference/reference.rst:3165
 msgid ""
 "pytest -rA           # show all outcomes\n"
 "pytest -rfE          # show only failed and errors (default)\n"
 "pytest -rfs          # show failed and skipped"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3164
+#: ../../../doc/en/reference/reference.rst:3169
 msgid "See :ref:`pytest.detailed_failed_tests_usage` for more information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3168
+#: ../../../doc/en/reference/reference.rst:3173
 msgid "Disable header."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3172
+#: ../../../doc/en/reference/reference.rst:3177
 msgid "Disable summary."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3176
+#: ../../../doc/en/reference/reference.rst:3181
 msgid "Do not fold skipped tests in short summary."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3180
+#: ../../../doc/en/reference/reference.rst:3185
 msgid "Force condensed summary output regardless of verbosity level."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3184
+#: ../../../doc/en/reference/reference.rst:3189
 msgid "Show locals in tracebacks (disabled by default)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3188
+#: ../../../doc/en/reference/reference.rst:3193
 msgid ""
 "Hide locals in tracebacks (negate :option:`--showlocals` passed through "
 "addopts)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3192
+#: ../../../doc/en/reference/reference.rst:3197
 msgid "Traceback print mode:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3194
+#: ../../../doc/en/reference/reference.rst:3199
 msgid "``auto``: intelligent traceback formatting (default)"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3195
+#: ../../../doc/en/reference/reference.rst:3200
 msgid "``long``: exhaustive, informative traceback formatting"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3196
+#: ../../../doc/en/reference/reference.rst:3201
 msgid "``short``: shorter traceback format"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3197
+#: ../../../doc/en/reference/reference.rst:3202
 msgid "``line``: only the failing line"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3198
+#: ../../../doc/en/reference/reference.rst:3203
 msgid "``native``: Python's standard traceback"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3199
+#: ../../../doc/en/reference/reference.rst:3204
 msgid "``no``: no traceback"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3201
+#: ../../../doc/en/reference/reference.rst:3206
 msgid "See :ref:`how-to-modifying-python-tb-printing` for examples."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3205
+#: ../../../doc/en/reference/reference.rst:3210
 msgid "Show tracebacks for xfail (as long as :option:`--tb` != ``no``)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3209
+#: ../../../doc/en/reference/reference.rst:3214
 msgid "Controls how captured stdout/stderr/log is shown on failed tests."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3211
+#: ../../../doc/en/reference/reference.rst:3216
 msgid "``no``: don't show captured output"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3212
+#: ../../../doc/en/reference/reference.rst:3217
 msgid "``stdout``: show captured stdout"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3213
+#: ../../../doc/en/reference/reference.rst:3218
 msgid "``stderr``: show captured stderr"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3214
+#: ../../../doc/en/reference/reference.rst:3219
 msgid "``log``: show captured logging"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3215
+#: ../../../doc/en/reference/reference.rst:3220
 msgid "``all`` (default): show all captured output"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3219
+#: ../../../doc/en/reference/reference.rst:3224
 msgid "Color terminal output:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3221
+#: ../../../doc/en/reference/reference.rst:3226
 msgid "``yes``: always use color"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3222
+#: ../../../doc/en/reference/reference.rst:3227
 msgid "``no``: never use color"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3223
+#: ../../../doc/en/reference/reference.rst:3228
 msgid "``auto`` (default): use color if terminal supports it"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3227
+#: ../../../doc/en/reference/reference.rst:3232
 msgid ""
 "Whether code should be highlighted (only if :option:`--color` is also "
 "enabled). Default: ``yes``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3232
+#: ../../../doc/en/reference/reference.rst:3237
 msgid "Send failed|all info to bpaste.net pastebin service."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3236
+#: ../../../doc/en/reference/reference.rst:3241
 msgid ""
 "Show N slowest setup/test durations (N=0 for all). See :ref:`durations`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3241
+#: ../../../doc/en/reference/reference.rst:3246
 msgid ""
 "Minimal duration in seconds for inclusion in slowest list. Default: 0.005 "
 "(or 0.0 if ``-vv`` is given)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3245
+#: ../../../doc/en/reference/reference.rst:3250
 msgid "Output Capture"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3249
+#: ../../../doc/en/reference/reference.rst:3254
 msgid "Per-test capturing method:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3251
+#: ../../../doc/en/reference/reference.rst:3256
 msgid "``fd``: capture at file descriptor level (default)"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3252
+#: ../../../doc/en/reference/reference.rst:3257
 msgid "``sys``: capture at sys level"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3253
+#: ../../../doc/en/reference/reference.rst:3258
 msgid "``no``: don't capture output"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3254
+#: ../../../doc/en/reference/reference.rst:3259
 msgid "``tee-sys``: capture but also show output on terminal"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3256
+#: ../../../doc/en/reference/reference.rst:3261
 msgid "See :ref:`captures`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3260
+#: ../../../doc/en/reference/reference.rst:3265
 msgid "Shortcut for :option:`--capture=no`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3263
+#: ../../../doc/en/reference/reference.rst:3268
 msgid "JUnit XML"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3267
+#: ../../../doc/en/reference/reference.rst:3272
 msgid "Create junit-xml style report file at given path."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3271
+#: ../../../doc/en/reference/reference.rst:3276
 msgid "Prepend prefix to classnames in junit-xml output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3274
+#: ../../../doc/en/reference/reference.rst:3279
 msgid "Cache"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3278
+#: ../../../doc/en/reference/reference.rst:3283
 msgid ""
 "Show cache contents, don't perform collection or tests. Default glob "
 "pattern: ``'*'``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3283
+#: ../../../doc/en/reference/reference.rst:3288
 msgid "Remove all cache contents at start of test run. See :ref:`cache`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3291
+#: ../../../doc/en/reference/reference.rst:3296
 msgid "Disable warnings summary."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3295
+#: ../../../doc/en/reference/reference.rst:3300
 msgid ""
 "Set which warnings to report, see ``-W`` option of Python itself. Can be "
 "specified multiple times."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3300
+#: ../../../doc/en/reference/reference.rst:3305
 msgid ""
 "Exit with :class:`pytest.ExitCode` ``MAX_WARNINGS_ERROR`` (code ``6``) if "
 "all the tests pass, but the number of warnings exceeds the given threshold. "
@@ -11737,235 +11765,235 @@ msgid ""
 "the :confval:`max_warnings` configuration option."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3305
+#: ../../../doc/en/reference/reference.rst:3310
 msgid "Doctest"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3309
+#: ../../../doc/en/reference/reference.rst:3314
 msgid "Run doctests in all .py modules."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3311
+#: ../../../doc/en/reference/reference.rst:3316
 msgid "See :ref:`doctest` for more information on using doctests with pytest."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3315
+#: ../../../doc/en/reference/reference.rst:3320
 msgid "Choose another output format for diffs on doctest failure:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3317
+#: ../../../doc/en/reference/reference.rst:3322
 msgid "``none``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3318
+#: ../../../doc/en/reference/reference.rst:3323
 msgid "``cdiff``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3319
+#: ../../../doc/en/reference/reference.rst:3324
 msgid "``ndiff``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3320
+#: ../../../doc/en/reference/reference.rst:3325
 msgid "``udiff``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3321
+#: ../../../doc/en/reference/reference.rst:3326
 msgid "``only_first_failure``"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3325
+#: ../../../doc/en/reference/reference.rst:3330
 msgid "Doctests file matching pattern. Default: ``test*.txt``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3330
+#: ../../../doc/en/reference/reference.rst:3335
 msgid "Ignore doctest collection errors."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3334
+#: ../../../doc/en/reference/reference.rst:3339
 msgid "For a given doctest, continue to run after the first failure."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3337
+#: ../../../doc/en/reference/reference.rst:3342
 msgid "Configuration"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3341
+#: ../../../doc/en/reference/reference.rst:3346
 msgid ""
 "Load configuration from ``FILE`` instead of trying to locate one of the "
 "implicit configuration files."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3345
+#: ../../../doc/en/reference/reference.rst:3350
 msgid ""
 "Define root directory for tests. Can be relative path: ``'root_dir'``, ``'./"
 "root_dir'``, ``'root_dir/another_dir/'``; absolute path: ``'/home/user/"
 "root_dir'``; path with variables: ``'$HOME/root_dir'``."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3350
+#: ../../../doc/en/reference/reference.rst:3355
 msgid ""
 "Base temporary directory for this test run. Warning: this directory is "
 "removed if it exists."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3353
+#: ../../../doc/en/reference/reference.rst:3358
 msgid ""
 "See :ref:`temporary directory location and retention` for more information."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3357
+#: ../../../doc/en/reference/reference.rst:3362
 msgid ""
 "Override configuration option with ``option=value`` style. Can be specified "
 "multiple times."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3362
+#: ../../../doc/en/reference/reference.rst:3367
 msgid "pytest -o strict_xfail=true -o cache_dir=cache"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3366
+#: ../../../doc/en/reference/reference.rst:3371
 msgid "Enables the :confval:`strict_config` option."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3370
+#: ../../../doc/en/reference/reference.rst:3375
 msgid "Enables the :confval:`strict_markers` option."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3374
+#: ../../../doc/en/reference/reference.rst:3379
 msgid ""
 "Enables the :confval:`strict` option (which enables all strictness options)."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3378
+#: ../../../doc/en/reference/reference.rst:3383
 msgid "Control assertion debugging tools:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3380
+#: ../../../doc/en/reference/reference.rst:3385
 msgid "``plain``: performs no assertion debugging"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3381
+#: ../../../doc/en/reference/reference.rst:3386
 msgid ""
 "``rewrite`` (default): rewrites assert statements in test modules on import "
 "to provide assert expression information"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3384
+#: ../../../doc/en/reference/reference.rst:3389
 msgid "Logging"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3386
+#: ../../../doc/en/reference/reference.rst:3391
 msgid "See :ref:`logging` for a guide on using these flags."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3390
+#: ../../../doc/en/reference/reference.rst:3395
 msgid ""
 "Level of messages to catch/display. Not set by default, so it depends on the "
 "root/parent log handler's effective level, where it is ``WARNING`` by "
 "default."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3395
+#: ../../../doc/en/reference/reference.rst:3400
 msgid "Log format used by the logging module."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3399
+#: ../../../doc/en/reference/reference.rst:3404
 msgid "Log date format used by the logging module."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3403
+#: ../../../doc/en/reference/reference.rst:3408
 msgid "CLI logging level. See :ref:`live_logs`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3407
+#: ../../../doc/en/reference/reference.rst:3412
 msgid "Log format used by the logging module for CLI output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3411
+#: ../../../doc/en/reference/reference.rst:3416
 msgid "Log date format used by the logging module for CLI output."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3415
+#: ../../../doc/en/reference/reference.rst:3420
 msgid "Path to a file logging will be written to."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3419
+#: ../../../doc/en/reference/reference.rst:3424
 msgid "Log file open mode:"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3421
+#: ../../../doc/en/reference/reference.rst:3426
 msgid "``w`` (default): recreate the file"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3422
+#: ../../../doc/en/reference/reference.rst:3427
 msgid "``a``: append to the file"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3426
+#: ../../../doc/en/reference/reference.rst:3431
 msgid "Log file logging level."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3430
+#: ../../../doc/en/reference/reference.rst:3435
 msgid "Log format used by the logging module for the log file."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3434
+#: ../../../doc/en/reference/reference.rst:3439
 msgid "Log date format used by the logging module for the log file."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3438
+#: ../../../doc/en/reference/reference.rst:3443
 msgid ""
 "Auto-indent multiline messages passed to the logging module. Accepts ``true|"
 "on``, ``false|off`` or an integer."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3443
+#: ../../../doc/en/reference/reference.rst:3448
 msgid "Disable a logger by name. Can be passed multiple times."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3446
+#: ../../../doc/en/reference/reference.rst:3451
 msgid "Plugin and Extension Management"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3450
+#: ../../../doc/en/reference/reference.rst:3455
 msgid ""
 "Early-load given plugin module name or entry point (multi-allowed). To avoid "
 "loading of plugins, use the ``no:`` prefix, e.g. ``no:doctest``. See "
 "also :option:`--disable-plugin-autoload`."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3456
+#: ../../../doc/en/reference/reference.rst:3461
 msgid ""
 "Disable plugin auto-loading through entry point packaging metadata. Only "
 "plugins explicitly specified in :option:`-p` or env "
 "var :envvar:`PYTEST_PLUGINS` will be loaded."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3460
+#: ../../../doc/en/reference/reference.rst:3465
 msgid "Version and Help"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3464
+#: ../../../doc/en/reference/reference.rst:3469
 msgid ""
 "Display pytest version and information about plugins. When given twice, also "
 "display information about plugins."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3468
+#: ../../../doc/en/reference/reference.rst:3473
 msgid "Show help message and configuration info."
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3471
+#: ../../../doc/en/reference/reference.rst:3476
 msgid "Complete Help Output"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3473
+#: ../../../doc/en/reference/reference.rst:3478
 msgid ""
 "All the command-line flags can also be obtained by running ``pytest --"
 "help``::"
 msgstr ""
 
-#: ../../../doc/en/reference/reference.rst:3475
+#: ../../../doc/en/reference/reference.rst:3480
 msgid ""
 "$ pytest --help\n"
 "usage: pytest [options] [file_or_dir] [file_or_dir] [...]\n"
