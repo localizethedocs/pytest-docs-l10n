@@ -41,7 +41,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:13
 msgid "https://docs.pytest.org/en/stable/"
-msgstr ""
+msgstr "https://docs.pytest.org/en/stable/"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:15
 msgid "As usual, you can upgrade from PyPI via:"
@@ -49,7 +49,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:17
 msgid "pip install -U pytest"
-msgstr ""
+msgstr "pip install -U pytest"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:19
 msgid "Thanks to all of the contributors to this release:"
@@ -81,7 +81,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:27
 msgid "Bruno Oliveira"
-msgstr ""
+msgstr "Bruno Oliveira"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:28
 msgid "Bryn Lloyd"
@@ -113,7 +113,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:35
 msgid "Freya Bruhin"
-msgstr ""
+msgstr "Freya Bruhin"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:36
 msgid "Henry Schreiner"
@@ -149,7 +149,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:44
 msgid "Marc Mueller"
-msgstr ""
+msgstr "Marc Mueller"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:45
 msgid "Marcel Telka"
@@ -201,7 +201,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:57
 msgid "Ran Benita"
-msgstr ""
+msgstr "Ran Benita"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:58
 msgid "RetroEdit"
@@ -209,7 +209,7 @@ msgstr ""
 
 #: ../../../doc/en/announce/release-9.2.0.rst:59
 msgid "Ronny Pfannschmidt"
-msgstr ""
+msgstr "Ronny Pfannschmidt"
 
 #: ../../../doc/en/announce/release-9.2.0.rst:60
 msgid "Scott Huberty"
