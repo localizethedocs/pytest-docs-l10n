@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../doc/en/explanation/goodpractices.rst:8
 msgid "Install package with pip"
-msgstr "使用 pip 安裝軟體包"
+msgstr ""
 
 #: ../../../doc/en/explanation/goodpractices.rst:10
 msgid ""
@@ -50,13 +50,6 @@ msgid ""
 "name = \"PACKAGENAME\"\n"
 "version = \"PACKAGEVERSION\""
 msgstr ""
-"[build-system]\n"
-"requires = [\"hatchling\"]\n"
-"build-backend = \"hatchling.build\"\n"
-"\n"
-"[project]\n"
-"name = \"PACKAGENAME\"\n"
-"version = \"PACKAGEVERSION\""
 
 #: ../../../doc/en/explanation/goodpractices.rst:29
 msgid ""
@@ -72,7 +65,7 @@ msgstr ""
 
 #: ../../../doc/en/explanation/goodpractices.rst:33
 msgid "pip install -e ."
-msgstr "pip install -e ."
+msgstr ""
 
 #: ../../../doc/en/explanation/goodpractices.rst:37
 msgid ""

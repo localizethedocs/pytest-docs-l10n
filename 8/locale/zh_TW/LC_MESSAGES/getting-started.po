@@ -35,7 +35,7 @@ msgstr ""
 
 #: ../../../doc/en/getting-started.rst:16
 msgid "pip install -U pytest"
-msgstr "pip install -U pytest"
+msgstr ""
 
 #: ../../../doc/en/getting-started.rst:20
 msgid "Check that you installed the correct version:"
