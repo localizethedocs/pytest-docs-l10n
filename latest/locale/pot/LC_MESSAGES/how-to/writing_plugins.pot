@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 17:34+0000\n"
+"POT-Creation-Date: 2026-12-07 21:05+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -584,8 +584,7 @@ msgid ""
 "    \"\"\"Make sure that our plugin works.\"\"\"\n"
 "\n"
 "    # create a temporary conftest.py file\n"
-"    pytester.makeconftest(\n"
-"        \"\"\"\n"
+"    pytester.makeconftest(\"\"\"\n"
 "        import pytest\n"
 "\n"
 "        @pytest.fixture(params=[\n"
@@ -595,19 +594,16 @@ msgid ""
 "        ])\n"
 "        def name(request):\n"
 "            return request.param\n"
-"    \"\"\"\n"
-"    )\n"
+"    \"\"\")\n"
 "\n"
 "    # create a temporary pytest test file\n"
-"    pytester.makepyfile(\n"
-"        \"\"\"\n"
+"    pytester.makepyfile(\"\"\"\n"
 "        def test_hello_default(hello):\n"
 "            assert hello() == \"Hello World!\"\n"
 "\n"
 "        def test_hello_name(hello, name):\n"
 "            assert hello(name) == \"Hello {0}!\".format(name)\n"
-"    \"\"\"\n"
-"    )\n"
+"    \"\"\")\n"
 "\n"
 "    # run all tests with pytest\n"
 "    result = pytester.runpytest()\n"
@@ -616,7 +612,7 @@ msgid ""
 "    result.assert_outcomes(passed=4)"
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:430
+#: ../../../doc/en/how-to/writing_plugins.rst:426
 msgid ""
 ":meth:`pytest.RunResult.assert_outcomes` parses pytest's standard terminal "
 "summary. A plugin that changes or removes that summary can make outcome "
@@ -625,7 +621,7 @@ msgid ""
 "run should not discover third-party plugins."
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:437
+#: ../../../doc/en/how-to/writing_plugins.rst:433
 msgid ""
 "Additionally it is possible to copy examples to the ``pytester``'s isolated "
 "environment before running pytest on it. This way we can abstract the tested "
@@ -633,21 +629,21 @@ msgid ""
 "longer ``conftest.py`` files."
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:441
+#: ../../../doc/en/how-to/writing_plugins.rst:437
 msgid ""
 "Note that for ``pytester.copy_example`` to work we need to set "
 "`pytester_example_dir` in our configuration file to tell pytest where to "
 "look for example files."
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:444
+#: ../../../doc/en/how-to/writing_plugins.rst:440
 msgid ""
 "# content of pytest.toml\n"
 "[pytest]\n"
 "pytester_example_dir = \".\""
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:451
+#: ../../../doc/en/how-to/writing_plugins.rst:447
 msgid ""
 "# content of test_example.py\n"
 "\n"
@@ -661,7 +657,7 @@ msgid ""
 "    pass"
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:464
+#: ../../../doc/en/how-to/writing_plugins.rst:460
 msgid ""
 "$ pytest\n"
 "=========================== test session starts "
@@ -676,7 +672,7 @@ msgid ""
 "============================ 2 passed in 0.12s ============================="
 msgstr ""
 
-#: ../../../doc/en/how-to/writing_plugins.rst:477
+#: ../../../doc/en/how-to/writing_plugins.rst:473
 msgid ""
 "For more information about the result object that ``runpytest()`` returns, "
 "and the methods that it provides please check out the :py:class:`RunResult "
