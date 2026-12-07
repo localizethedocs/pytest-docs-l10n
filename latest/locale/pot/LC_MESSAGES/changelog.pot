@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 17:34+0000\n"
+"POT-Creation-Date: 2026-12-07 21:05+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -38,7 +38,7 @@ msgid "To be included in v\\ |release| (if present)"
 msgstr ""
 
 #: ../../../doc/[towncrier-fragments]:2
-msgid "pytest \\ |release| [UNRELEASED DRAFT] (2026-11-16)"
+msgid "pytest \\ |release| [UNRELEASED DRAFT] (2026-12-07)"
 msgstr ""
 
 #: ../../../doc/en/changelog.rst:58 ../../../doc/en/changelog.rst:505
@@ -56,18 +56,52 @@ msgid ""
 "deprecated, use integers instead -- see :ref:`toml-numeric-strings`."
 msgstr ""
 
-#: ../../../doc/en/changelog.rst:96 ../../../doc/en/changelog.rst:588
-#: ../../../doc/en/changelog.rst:1061 ../../../doc/en/changelog.rst:1397
-#: ../../../doc/en/changelog.rst:1910 ../../../doc/[towncrier-fragments]:12
-msgid "Improvements in existing functionality"
+#: ../../../doc/en/changelog.rst:83 ../../../doc/en/changelog.rst:561
+#: ../../../doc/en/changelog.rst:927 ../../../doc/en/changelog.rst:1331
+#: ../../../doc/en/changelog.rst:1872 ../../../doc/[towncrier-fragments]:12
+msgid "New features"
 msgstr ""
 
 #: ../../../doc/[towncrier-fragments]:14
+msgid ""
+"`#15432 <https://github.com/pytest-dev/pytest/issues/"
+"15432>`_: :meth:`MonkeyPatch.setenv <pytest.MonkeyPatch.setenv>` now issues "
+"a :class:`~pytest.PytestWarning` when ``prepend`` is used on an environment "
+"variable that is set but empty, since an empty value means different things "
+"for different variables (an empty entry in ``PATH`` is the current "
+"directory). The new ``empty`` keyword argument chooses the result and "
+"silences the warning: ``\"keep\"`` gives ``value + prepend`` (the current "
+"behavior) and ``\"skip\"`` gives just ``value``."
+msgstr ""
+
+#: ../../../doc/en/changelog.rst:96 ../../../doc/en/changelog.rst:588
+#: ../../../doc/en/changelog.rst:1061 ../../../doc/en/changelog.rst:1397
+#: ../../../doc/en/changelog.rst:1910 ../../../doc/[towncrier-fragments]:19
+msgid "Improvements in existing functionality"
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:21
 msgid ""
 "`#12582 <https://github.com/pytest-dev/pytest/issues/12582>`_: pytest now "
 "warns when the reason given to ``pytest.mark.skip`` looks like a condition "
 "(for example ``\"sys.platform == 'win32'\"``), since ``pytest.mark.skipif`` "
 "was probably intended."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:24
+msgid ""
+"`#14630 <https://github.com/pytest-dev/pytest/issues/14630>`_: "
+"``pytestmark`` may now be any sequence of marks, for example a tuple, "
+"instead of only a ``list`` or a single mark. This applies consistently to "
+"modules, classes and functions."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:28
+msgid ""
+"`#4871 <https://github.com/pytest-dev/pytest/issues/4871>`_: Function-scoped "
+"fixtures no longer register their finalizer with the higher-scoped fixtures "
+"they request, so finalizers no longer accumulate in fixtures such as "
+"``tmp_path_factory`` for every test that uses ``tmp_path``."
 msgstr ""
 
 #: ../../../doc/en/changelog.rst:209 ../../../doc/en/changelog.rst:472
@@ -77,11 +111,72 @@ msgstr ""
 #: ../../../doc/en/changelog.rst:1278 ../../../doc/en/changelog.rst:1569
 #: ../../../doc/en/changelog.rst:1727 ../../../doc/en/changelog.rst:1768
 #: ../../../doc/en/changelog.rst:1809 ../../../doc/en/changelog.rst:1855
-#: ../../../doc/en/changelog.rst:1971 ../../../doc/[towncrier-fragments]:19
+#: ../../../doc/en/changelog.rst:1971 ../../../doc/[towncrier-fragments]:33
 msgid "Bug fixes"
 msgstr ""
 
-#: ../../../doc/[towncrier-fragments]:21
+#: ../../../doc/[towncrier-fragments]:35
+msgid ""
+"`#10406 <https://github.com/pytest-dev/pytest/issues/"
+"10406>`_: :ref:`filterwarnings <pytest.mark.filterwarnings ref>` marks on a "
+"closer level now take precedence over marks on a farther one: a mark from "
+"parametrization over one on the test function, the function over its class, "
+"and a class over the module. Previously the farthest mark won, so for "
+"example a module or class level ``filterwarnings(\"error\")`` overrode a "
+"test's own ``filterwarnings(\"ignore\")``."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:41
+msgid ""
+"`#12731 <https://github.com/pytest-dev/pytest/issues/"
+"12731>`_: :meth:`pytest.Pytester.runpytest` now gives each test "
+"using :fixture:`pytester` its own ``--basetemp`` instead of one shared by "
+"all of them. The shared directory was wiped by every inner session, so inner "
+"runs of different tests reused the same :fixture:`tmp_path` directories and "
+"a later test deleted the inner :fixture:`tmp_path` a failing earlier test "
+"had left behind. This applies to ``--runpytest=subprocess`` too."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:44
+msgid ""
+"`#13296 <https://github.com/pytest-dev/pytest/issues/13296>`_: Fixed "
+"``conftest.py`` files being imported twice on Windows (causing errors such "
+"as ``ValueError: option names {...} already added``) when a command-line "
+"path argument used a different casing than the directory on disk."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:47
+msgid ""
+"`#14329 <https://github.com/pytest-dev/pytest/issues/"
+"14329>`_: :meth:`~_pytest.nodes.Node.iter_markers` "
+"and :meth:`~_pytest.nodes.Node.get_closest_marker` now walk the class MRO "
+"closest-first, so a marker on a subclass takes precedence over the same "
+"marker on one of its base classes. This includes :ref:`skipif "
+"<pytest.mark.skipif ref>` and :ref:`xfail <pytest.mark.xfail ref>`: a "
+"subclass' mark now decides, where previously the base class' did, for "
+"example a base class' ``strict=True`` no longer applies when the subclass "
+"has its own ``xfail``."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:54
+msgid ""
+"``own_markers`` keeps its previous (base class first) order, and so do the "
+"consumers that compose markers rather than look one up: :ref:`usefixtures "
+"<usefixtures>` fixtures are still requested in the same order as before, "
+"inherited class level :ref:`parametrize <pytest.mark.parametrize ref>` "
+"markers still compose their test IDs the same way, and a "
+"subclass' :ref:`filterwarnings <pytest.mark.filterwarnings ref>` still takes "
+"precedence over its base class'."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:62
+msgid ""
+"`#15174 <https://github.com/pytest-dev/pytest/issues/15174>`_: Fixed a race "
+"as concurrent pytest sessions of the same user would fail at completion with "
+"``FileNotFoundError`` while removing a dead ``pytest-current`` symlink."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:65
 msgid ""
 "`#15201 <https://github.com/pytest-dev/pytest/issues/15201>`_: Subtest "
 "timing (start, stop and duration) no longer breaks when the test under "
@@ -89,14 +184,21 @@ msgid ""
 "now uses pytest's internal timing like regular test phases do."
 msgstr ""
 
-#: ../../../doc/[towncrier-fragments]:24
+#: ../../../doc/[towncrier-fragments]:68
+msgid ""
+"`#15237 <https://github.com/pytest-dev/pytest/issues/15237>`_: Prevented "
+"logging capture from failing when another thread registers a logger during "
+"capture setup."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:71
 msgid ""
 "`#15284 <https://github.com/pytest-dev/pytest/issues/15284>`_: Fixed a "
 "regression in :func:`pytest.approx` with JAX arrays when an inexact float "
 "tolerance is supplied."
 msgstr ""
 
-#: ../../../doc/[towncrier-fragments]:27
+#: ../../../doc/[towncrier-fragments]:74
 msgid ""
 "`#15290 <https://github.com/pytest-dev/pytest/issues/15290>`_: Native TOML "
 "configuration again accepts numeric strings such as ``\"2\"`` "
@@ -105,7 +207,7 @@ msgid ""
 "regressed by :pr:`15153`."
 msgstr ""
 
-#: ../../../doc/[towncrier-fragments]:30
+#: ../../../doc/[towncrier-fragments]:77
 msgid ""
 "`#15337 <https://github.com/pytest-dev/pytest/issues/15337>`_: Fixed an "
 "``INTERNALERROR`` crash when running pytest on Python 3.10.0 exactly: a "
@@ -113,20 +215,145 @@ msgid ""
 "(:issue:`15337`)."
 msgstr ""
 
-#: ../../../doc/[towncrier-fragments]:33
+#: ../../../doc/[towncrier-fragments]:80
 msgid ""
 "`#15361 <https://github.com/pytest-dev/pytest/issues/15361>`_: Fixed an "
 "``IndexError`` in ``Collector.repr_failure`` when ``CollectError`` is raised "
 "without arguments."
 msgstr ""
 
-#: ../../../doc/[towncrier-fragments]:36
+#: ../../../doc/[towncrier-fragments]:83
 msgid ""
 "`#15370 <https://github.com/pytest-dev/pytest/issues/15370>`_: "
 "Fixed :ref:`@pytest.mark.parametrize <pytest.mark.parametrize ref>` ``ids`` "
 "being escaped again for every further test sharing the mark (for example on "
 "a class, or across repeated :func:`pytest.main` calls): the mark now stores "
 "the raw ids instead of the resolved ones."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:86
+msgid ""
+"`#15406 <https://github.com/pytest-dev/pytest/issues/15406>`_: Fixed "
+"quadratic slowdown of the ``-rP``/``-rX`` and failure summaries in large "
+"test suites, caused by rescanning all teardown reports for every test."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:89
+msgid ""
+"`#15410 <https://github.com/pytest-dev/pytest/issues/"
+"15410>`_: :envvar:`PYTEST_THEME` now actually changes the code highlighting "
+"colors."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:91
+msgid ""
+"Previously the style was validated but ignored, because pygments' 16-color "
+"``TerminalFormatter`` does not support styles. When :envvar:`PYTEST_THEME` "
+"is set, pytest now uses the 256-color formatter, or the true-color formatter "
+"when ``COLORTERM`` is ``truecolor`` or "
+"``24bit``. :envvar:`PYTEST_THEME_MODE` only applies when no theme is set."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:96
+msgid ""
+"`#15412 <https://github.com/pytest-dev/pytest/issues/15412>`_: Fixed a "
+"regression in pytest 9.2.0 where :func:`pytest.approx` "
+"raised :class:`TypeError` for a non-numeric expected value, such as ``None`` "
+"in a list, when ``rel`` was passed explicitly. Non-numeric values are "
+"compared by equality again, as with the default tolerance."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:99
+msgid ""
+"`#15416 <https://github.com/pytest-dev/pytest/issues/15416>`_: Fixed pytest "
+"failing at the end of the session on Windows when the ``tmp_path`` symlinks "
+"cannot be followed, for example when the process runs with RedirectionGuard "
+"enabled (``WinError 448``)."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:102
+msgid ""
+"`#15435 <https://github.com/pytest-dev/pytest/issues/15435>`_: Fixed two "
+"races between pytest runs that clean up the same temporary directory root at "
+"the same time, such as concurrent runs by one user: one run's removal of an "
+"old temporary directory could fail with ``PytestWarning: (rm_rf) error "
+"removing ... Directory not empty``, and with ``-W error`` or "
+"``filterwarnings = error`` that run then failed after all of its tests had "
+"passed. In one of the two races, the directory was also left behind until "
+"its lock was three days old."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:105
+msgid ""
+"`#15453 <https://github.com/pytest-dev/pytest/issues/15453>`_: The ``file`` "
+"attribute of ``<testcase>`` elements in JUnit XML reports "
+"(``junit_family=xunit1``/``legacy``) now always uses ``/`` as path "
+"separator, matching the node ID, instead of ``\\`` on Windows."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:108
+msgid ""
+"`#15468 <https://github.com/pytest-dev/pytest/issues/15468>`_: Restore "
+"loggers' original disabled state after a run using :option:`--log-disable`, "
+"so subsequent calls to :func:`pytest.main` in the same process can capture "
+"logs normally."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:111
+msgid ""
+"`#2353 <https://github.com/pytest-dev/pytest/issues/2353>`_: "
+"``pytest_plugins`` entries imported as a side effect of another plugin now "
+"also get assertion rewriting."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:114
+msgid ""
+"`#7623 <https://github.com/pytest-dev/pytest/issues/"
+"7623>`_: :meth:`pytester.run <pytest.Pytester.run>` no longer raises "
+"``UnicodeDecodeError`` when a command writes output which is not valid "
+"UTF-8, such as a Python subprocess on a host whose locale encoding is not "
+"UTF-8; the undecodable bytes are now escaped instead."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:117
+msgid ""
+"`#8748 <https://github.com/pytest-dev/pytest/issues/8748>`_: Mocks passed as "
+"keyword arguments by :func:`unittest.mock.patch.multiple` are no longer "
+"requested as fixtures. With ``@patch.multiple(Foo, bar=DEFAULT)``, pytest no "
+"longer sets up a fixture named ``bar`` just to supply that argument. If "
+"nothing else requests ``bar``, ``@pytest.mark.parametrize(\"bar\", [1])`` "
+"now fails during collection with ``function uses no argument 'bar'``, as it "
+"already does for positional mocks."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:124
+msgid ""
+"`#9582 <https://github.com/pytest-dev/pytest/issues/9582>`_: Assertion "
+"rewriting now skips ``assert`` statements directly inside class bodies "
+"(while continuing to rewrite assertions inside methods), fixing "
+"``TypeError`` errors in :class:`enum.Enum` subclasses and avoiding polluting "
+"class namespaces with temporary ``@py_assert*`` attributes."
+msgstr ""
+
+#: ../../../doc/en/changelog.rst:387 ../../../doc/en/changelog.rst:757
+#: ../../../doc/en/changelog.rst:824 ../../../doc/en/changelog.rst:875
+#: ../../../doc/en/changelog.rst:1256 ../../../doc/en/changelog.rst:1297
+#: ../../../doc/en/changelog.rst:1666 ../../../doc/en/changelog.rst:1746
+#: ../../../doc/en/changelog.rst:1784 ../../../doc/en/changelog.rst:1836
+#: ../../../doc/en/changelog.rst:2022 ../../../doc/[towncrier-fragments]:129
+msgid "Improved documentation"
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:131
+msgid ""
+"`#12235 <https://github.com/pytest-dev/pytest/issues/12235>`_: Documented "
+"why ``OutcomeException`` derives from ``BaseException``."
+msgstr ""
+
+#: ../../../doc/[towncrier-fragments]:134
+msgid ""
+"`#15446 <https://github.com/pytest-dev/pytest/issues/15446>`_: Require "
+"attribution of LLM-generated content with an Assisted-by commit trailer."
 msgstr ""
 
 #: ../../../doc/en/changelog.rst:30
@@ -240,12 +467,6 @@ msgid ""
 "`#7323 <https://github.com/pytest-dev/pytest/issues/7323>`_: Passing "
 "``bytes`` to ``TerminalReporter.write_line()`` is now deprecated, pass a "
 "``str`` instead."
-msgstr ""
-
-#: ../../../doc/en/changelog.rst:83 ../../../doc/en/changelog.rst:561
-#: ../../../doc/en/changelog.rst:927 ../../../doc/en/changelog.rst:1331
-#: ../../../doc/en/changelog.rst:1872
-msgid "New features"
 msgstr ""
 
 #: ../../../doc/en/changelog.rst:85
@@ -957,15 +1178,6 @@ msgid ""
 "`#9924 <https://github.com/pytest-dev/pytest/issues/9924>`_: Fixed doctest "
 "option flags leaking between docstrings after a failure, skip, or expected "
 "failure."
-msgstr ""
-
-#: ../../../doc/en/changelog.rst:387 ../../../doc/en/changelog.rst:757
-#: ../../../doc/en/changelog.rst:824 ../../../doc/en/changelog.rst:875
-#: ../../../doc/en/changelog.rst:1256 ../../../doc/en/changelog.rst:1297
-#: ../../../doc/en/changelog.rst:1666 ../../../doc/en/changelog.rst:1746
-#: ../../../doc/en/changelog.rst:1784 ../../../doc/en/changelog.rst:1836
-#: ../../../doc/en/changelog.rst:2022
-msgid "Improved documentation"
 msgstr ""
 
 #: ../../../doc/en/changelog.rst:389

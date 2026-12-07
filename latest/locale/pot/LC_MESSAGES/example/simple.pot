@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 17:34+0000\n"
+"POT-Creation-Date: 2026-12-07 21:05+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -310,7 +310,7 @@ msgid ""
 msgstr ""
 
 #: ../../../doc/en/example/simple.rst:234
-#: ../../../doc/en/example/simple.rst:486
+#: ../../../doc/en/example/simple.rst:485
 msgid ""
 "$ pytest\n"
 "=========================== test session starts "
@@ -526,7 +526,6 @@ msgstr ""
 msgid ""
 "import os\n"
 "\n"
-"\n"
 "if os.environ.get(\"PYTEST_VERSION\") is not None:\n"
 "    # Things you want to do if your code is called by pytest.\n"
 "    ...\n"
@@ -535,15 +534,15 @@ msgid ""
 "    ..."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:427
+#: ../../../doc/en/example/simple.rst:426
 msgid "Adding info to test report header"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:431
+#: ../../../doc/en/example/simple.rst:430
 msgid "It's easy to present extra information in a ``pytest`` run:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:433
+#: ../../../doc/en/example/simple.rst:432
 msgid ""
 "# content of conftest.py\n"
 "\n"
@@ -552,11 +551,11 @@ msgid ""
 "    return \"project deps: mylib-1.1\""
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:441
+#: ../../../doc/en/example/simple.rst:440
 msgid "which will add the string to the test header accordingly:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:443
+#: ../../../doc/en/example/simple.rst:442
 msgid ""
 "$ pytest\n"
 "=========================== test session starts "
@@ -569,7 +568,7 @@ msgid ""
 "========================== no tests ran in 0.12s ==========================="
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:456
+#: ../../../doc/en/example/simple.rst:455
 msgid ""
 "It is also possible to return a list of strings which will be considered as "
 "several lines of information. You may consider "
@@ -577,7 +576,7 @@ msgid ""
 "applicable:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:460
+#: ../../../doc/en/example/simple.rst:459
 msgid ""
 "# content of conftest.py\n"
 "\n"
@@ -587,11 +586,11 @@ msgid ""
 "        return [\"info1: did you know that ...\", \"did you?\"]"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:469
+#: ../../../doc/en/example/simple.rst:468
 msgid "which will add info only when run with \"--v\":"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:471
+#: ../../../doc/en/example/simple.rst:470
 msgid ""
 "$ pytest -v\n"
 "=========================== test session starts "
@@ -607,21 +606,21 @@ msgid ""
 "========================== no tests ran in 0.12s ==========================="
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:484
+#: ../../../doc/en/example/simple.rst:483
 msgid "and nothing when run plainly:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:497
+#: ../../../doc/en/example/simple.rst:496
 msgid "Profiling test duration"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:503
+#: ../../../doc/en/example/simple.rst:502
 msgid ""
 "If you have a slow running large test suite you might want to find out which "
 "tests are the slowest. Let's make an artificial test suite:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:506
+#: ../../../doc/en/example/simple.rst:505
 msgid ""
 "# content of test_some_are_slow.py\n"
 "import time\n"
@@ -639,11 +638,11 @@ msgid ""
 "    time.sleep(0.3)"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:523
+#: ../../../doc/en/example/simple.rst:522
 msgid "Now we can profile which test functions execute the slowest:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:525
+#: ../../../doc/en/example/simple.rst:524
 msgid ""
 "$ pytest --durations=3\n"
 "=========================== test session starts "
@@ -662,11 +661,11 @@ msgid ""
 "============================ 3 passed in 0.12s ============================="
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:542
+#: ../../../doc/en/example/simple.rst:541
 msgid "Incremental testing - test steps"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:546
+#: ../../../doc/en/example/simple.rst:545
 msgid ""
 "Sometimes you may have a testing situation which consists of a series of "
 "test steps.  If one step fails it makes no sense to execute further steps as "
@@ -675,7 +674,7 @@ msgid ""
 "marker which is to be used on classes:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:552
+#: ../../../doc/en/example/simple.rst:551
 msgid ""
 "# content of conftest.py\n"
 "\n"
@@ -732,13 +731,13 @@ msgid ""
 "                pytest.xfail(f\"previous test failed ({test_name})\")"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:602
+#: ../../../doc/en/example/simple.rst:601
 msgid ""
 "These two hook implementations work together to abort incremental-marked "
 "tests in a class.  Here is a test module example:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:605
+#: ../../../doc/en/example/simple.rst:604
 msgid ""
 "# content of test_step.py\n"
 "\n"
@@ -761,11 +760,11 @@ msgid ""
 "    pass"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:627
+#: ../../../doc/en/example/simple.rst:626
 msgid "If we run this:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:629
+#: ../../../doc/en/example/simple.rst:628
 msgid ""
 "$ pytest -rx\n"
 "=========================== test session starts "
@@ -795,17 +794,17 @@ msgid ""
 "================== 1 failed, 2 passed, 1 xfailed in 0.12s =================="
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:653
+#: ../../../doc/en/example/simple.rst:652
 msgid ""
 "We'll see that ``test_deletion`` was not executed because "
 "``test_modification`` failed.  It is reported as an \"expected failure\"."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:658
+#: ../../../doc/en/example/simple.rst:657
 msgid "Package/Directory-level fixtures (setups)"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:660
+#: ../../../doc/en/example/simple.rst:659
 msgid ""
 "If you have nested test directories, you can have per-directory fixture "
 "scopes by placing fixture functions in a ``conftest.py`` file in that "
@@ -817,12 +816,12 @@ msgid ""
 "actual tests."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:668
+#: ../../../doc/en/example/simple.rst:667
 msgid ""
 "Here is an example for making a ``db`` fixture available in a directory:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:670
+#: ../../../doc/en/example/simple.rst:669
 msgid ""
 "# content of a/conftest.py\n"
 "import pytest\n"
@@ -837,46 +836,46 @@ msgid ""
 "    return DB()"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:684
+#: ../../../doc/en/example/simple.rst:683
 msgid "and then a test module in that directory:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:686
+#: ../../../doc/en/example/simple.rst:685
 msgid ""
 "# content of a/test_db.py\n"
 "def test_a1(db):\n"
 "    assert 0, db  # to show value"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:692
+#: ../../../doc/en/example/simple.rst:691
 msgid "another test module:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:694
+#: ../../../doc/en/example/simple.rst:693
 msgid ""
 "# content of a/test_db2.py\n"
 "def test_a2(db):\n"
 "    assert 0, db  # to show value"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:700
+#: ../../../doc/en/example/simple.rst:699
 msgid ""
 "and then a module in a sister directory which will not see the ``db`` "
 "fixture:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:703
+#: ../../../doc/en/example/simple.rst:702
 msgid ""
 "# content of b/test_error.py\n"
 "def test_root(db):  # no db here, will error out\n"
 "    pass"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:709
+#: ../../../doc/en/example/simple.rst:708
 msgid "We can run this:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:711
+#: ../../../doc/en/example/simple.rst:710
 msgid ""
 "$ pytest\n"
 "=========================== test session starts "
@@ -951,7 +950,7 @@ msgid ""
 "============= 3 failed, 2 passed, 1 xfailed, 1 error in 0.12s =============="
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:772
+#: ../../../doc/en/example/simple.rst:771
 msgid ""
 "The two test modules in the ``a`` directory see the same ``db`` fixture "
 "instance while the one test in the sister-directory ``b`` doesn't see it.  "
@@ -961,11 +960,11 @@ msgid ""
 "always executed ahead of the first test executing)."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:781
+#: ../../../doc/en/example/simple.rst:780
 msgid "Post-process test reports / failures"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:783
+#: ../../../doc/en/example/simple.rst:782
 msgid ""
 "If you want to postprocess test reports and need access to the executing "
 "environment you can implement a hook that gets called when the test "
@@ -975,7 +974,7 @@ msgid ""
 "just write some information out to a ``failures`` file:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:790
+#: ../../../doc/en/example/simple.rst:789
 msgid ""
 "# content of conftest.py\n"
 "\n"
@@ -1004,12 +1003,12 @@ msgid ""
 "    return rep"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:819
-#: ../../../doc/en/example/simple.rst:916
+#: ../../../doc/en/example/simple.rst:818
+#: ../../../doc/en/example/simple.rst:915
 msgid "if you then have failing tests:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:821
+#: ../../../doc/en/example/simple.rst:820
 msgid ""
 "# content of test_module.py\n"
 "def test_fail1(tmp_path):\n"
@@ -1020,11 +1019,11 @@ msgid ""
 "    assert 0"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:831
+#: ../../../doc/en/example/simple.rst:830
 msgid "and run them:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:833
+#: ../../../doc/en/example/simple.rst:832
 msgid ""
 "$ pytest test_module.py\n"
 "=========================== test session starts "
@@ -1062,28 +1061,28 @@ msgid ""
 "============================ 2 failed in 0.12s ============================="
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:865
+#: ../../../doc/en/example/simple.rst:864
 msgid "you will have a \"failures\" file which contains the failing test ids:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:867
+#: ../../../doc/en/example/simple.rst:866
 msgid ""
 "$ cat failures\n"
 "test_module.py::test_fail1 (PYTEST_TMPDIR/test_fail10)\n"
 "test_module.py::test_fail2"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:874
+#: ../../../doc/en/example/simple.rst:873
 msgid "Making test result information available in fixtures"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:878
+#: ../../../doc/en/example/simple.rst:877
 msgid ""
 "If you want to make test result reports available in fixture finalizers here "
 "is a little example implemented via a local plugin:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:881
+#: ../../../doc/en/example/simple.rst:880
 msgid ""
 "# content of conftest.py\n"
 "import pytest\n"
@@ -1118,7 +1117,7 @@ msgid ""
 "        print(\"executing test failed or skipped\", request.node.nodeid)"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:918
+#: ../../../doc/en/example/simple.rst:917
 msgid ""
 "# content of test_module.py\n"
 "\n"
@@ -1142,11 +1141,11 @@ msgid ""
 "    assert 0"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:941
+#: ../../../doc/en/example/simple.rst:940
 msgid "and run it:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:943
+#: ../../../doc/en/example/simple.rst:942
 msgid ""
 "$ pytest -s test_module.py\n"
 "=========================== test session starts "
@@ -1198,17 +1197,17 @@ msgid ""
 "======================== 2 failed, 1 error in 0.12s ========================"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:987
+#: ../../../doc/en/example/simple.rst:986
 msgid ""
 "You'll see that the fixture finalizers could use the precise reporting "
 "information."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:993
+#: ../../../doc/en/example/simple.rst:992
 msgid "``PYTEST_CURRENT_TEST`` environment variable"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:997
+#: ../../../doc/en/example/simple.rst:996
 msgid ""
 "Sometimes a test session might get stuck and there might be no easy way to "
 "figure out which test got stuck, for example if pytest was run in quiet mode "
@@ -1217,14 +1216,14 @@ msgid ""
 "\"flaky\" kind of tests."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1001
+#: ../../../doc/en/example/simple.rst:1000
 msgid ""
 "``pytest`` sets the :envvar:`PYTEST_CURRENT_TEST` environment variable when "
 "running tests, which can be inspected by process monitoring utilities or "
 "libraries like :pypi:`psutil` to discover which test got stuck if necessary:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1004
+#: ../../../doc/en/example/simple.rst:1003
 msgid ""
 "import psutil\n"
 "\n"
@@ -1235,47 +1234,47 @@ msgid ""
 "{environ[\"PYTEST_CURRENT_TEST\"]}')"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1013
+#: ../../../doc/en/example/simple.rst:1012
 msgid ""
 "During the test session pytest will set ``PYTEST_CURRENT_TEST`` to the "
 "current test :ref:`nodeid <nodeids>` and the current stage, which can be "
 "``setup``, ``call``, or ``teardown``."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1017
+#: ../../../doc/en/example/simple.rst:1016
 msgid ""
 "For example, when running a single test function named ``test_foo`` from "
 "``foo_module.py``, ``PYTEST_CURRENT_TEST`` will be set to:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1020
+#: ../../../doc/en/example/simple.rst:1019
 msgid "``foo_module.py::test_foo (setup)``"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1021
+#: ../../../doc/en/example/simple.rst:1020
 msgid "``foo_module.py::test_foo (call)``"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1022
+#: ../../../doc/en/example/simple.rst:1021
 msgid "``foo_module.py::test_foo (teardown)``"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1024
+#: ../../../doc/en/example/simple.rst:1023
 msgid "In that order."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1028
+#: ../../../doc/en/example/simple.rst:1027
 msgid ""
 "The contents of ``PYTEST_CURRENT_TEST`` is meant to be human readable and "
 "the actual format can be changed between releases (even bug fixes) so it "
 "shouldn't be relied on for scripting or automation."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1035
+#: ../../../doc/en/example/simple.rst:1034
 msgid "Freezing pytest"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1037
+#: ../../../doc/en/example/simple.rst:1036
 msgid ""
 "If you freeze your application using a tool like `PyInstaller <https://"
 "pyinstaller.readthedocs.io>`_ in order to distribute it to your end-users, "
@@ -1286,7 +1285,7 @@ msgid ""
 "which can be useful to obtain more information about a hard to reproduce bug."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1045
+#: ../../../doc/en/example/simple.rst:1044
 msgid ""
 "Fortunately recent ``PyInstaller`` releases already have a custom hook for "
 "pytest, but if you are using another tool to freeze executables such as "
@@ -1295,7 +1294,7 @@ msgid ""
 "to find the internal modules varies from tool to tool, however."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1051
+#: ../../../doc/en/example/simple.rst:1050
 msgid ""
 "Instead of freezing the pytest runner as a separate executable, you can make "
 "your frozen program work as the pytest runner by some clever argument "
@@ -1308,7 +1307,7 @@ msgid ""
 "pytest.main."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1060
+#: ../../../doc/en/example/simple.rst:1059
 msgid ""
 "# contents of app_main.py\n"
 "import sys\n"
@@ -1325,13 +1324,13 @@ msgid ""
 "    ..."
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1077
+#: ../../../doc/en/example/simple.rst:1076
 msgid ""
 "This allows you to execute tests using the frozen application with standard "
 "``pytest`` command-line options:"
 msgstr ""
 
-#: ../../../doc/en/example/simple.rst:1080
+#: ../../../doc/en/example/simple.rst:1079
 msgid ""
 "./app_main --pytest --verbose --tb=long --junit=xml=results.xml test-suite/"
 msgstr ""

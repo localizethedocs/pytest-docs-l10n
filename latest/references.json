@@ -47,9 +47,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-15 11:11:52 -0300",
-      "hash" : "50234b4e670064c42a4c29cb6258115a2079ba4c",
-      "title" : "Fix startup crash on Python 3.10.0 caused by missing NodeId cache (#15342)"
+      "date" : "2026-12-06 07:40:17 +0100",
+      "hash" : "26a3e489cd504a7302540d0fd929fa91c54b0b20",
+      "title" : "[automated] Update plugin list (#15544)"
     }
   },
   "type" : "branch",
