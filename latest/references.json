@@ -47,9 +47,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-15 11:11:52 -0300",
-      "hash" : "50234b4e670064c42a4c29cb6258115a2079ba4c",
-      "title" : "Fix startup crash on Python 3.10.0 caused by missing NodeId cache (#15342)"
+      "date" : "2026-12-21 16:56:04 +0000",
+      "hash" : "9db96df38251e6214b4be103d2aa21897594fbd4",
+      "title" : "Keep user site importable when HOME is redirected (#15569)"
     }
   },
   "type" : "branch",

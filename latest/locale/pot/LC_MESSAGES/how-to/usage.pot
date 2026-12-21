@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 17:34+0000\n"
+"POT-Creation-Date: 2026-12-21 17:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -180,10 +180,20 @@ msgid "pytest @tests_to_run.txt"
 msgstr ""
 
 #: ../../../doc/en/how-to/usage.rst:116
-msgid "where ``tests_to_run.txt`` contains an entry per line, e.g.:"
+msgid ""
+"In PowerShell, quote the whole argument so that PowerShell passes the "
+"leading ``@`` to pytest literally."
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:118
+#: ../../../doc/en/how-to/usage.rst:119
+msgid "pytest '@tests_to_run.txt'"
+msgstr ""
+
+#: ../../../doc/en/how-to/usage.rst:123
+msgid "The file ``tests_to_run.txt`` contains an entry per line, e.g.:"
+msgstr ""
+
+#: ../../../doc/en/how-to/usage.rst:125
 msgid ""
 "tests/test_file.py\n"
 "tests/test_mod.py::test_func[x1,y2]\n"
@@ -191,137 +201,137 @@ msgid ""
 "-m slow"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:125
+#: ../../../doc/en/how-to/usage.rst:132
 msgid ""
 "This file can also be generated using ``pytest --collect-only -q`` and "
 "modified as needed."
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:128
+#: ../../../doc/en/how-to/usage.rst:135
 msgid "Getting help on version, option names, environment variables"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:130
+#: ../../../doc/en/how-to/usage.rst:137
 msgid ""
 "pytest --version   # shows where pytest was imported from\n"
 "pytest --fixtures  # show available builtin function arguments\n"
 "pytest -h | --help # show help on command line and config file options"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:140
+#: ../../../doc/en/how-to/usage.rst:147
 msgid "Profiling test execution duration"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:144
+#: ../../../doc/en/how-to/usage.rst:151
 msgid "To get a list of the slowest 10 test durations over 1.0s long:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:146
+#: ../../../doc/en/how-to/usage.rst:153
 msgid "pytest --durations=10 --durations-min=1.0"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:150
+#: ../../../doc/en/how-to/usage.rst:157
 msgid ""
 "By default, pytest will not show test durations that are too small (<0.005s) "
 "unless ``-vv`` is passed on the command-line."
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:154
+#: ../../../doc/en/how-to/usage.rst:161
 msgid "Managing loading of plugins"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:157
+#: ../../../doc/en/how-to/usage.rst:164
 msgid "Early loading plugins"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:159
+#: ../../../doc/en/how-to/usage.rst:166
 msgid ""
 "You can early-load plugins (internal and external) explicitly in the command-"
 "line with the :option:`-p` option::"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:161
+#: ../../../doc/en/how-to/usage.rst:168
 msgid "pytest -p mypluginmodule"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:163
+#: ../../../doc/en/how-to/usage.rst:170
 msgid "The option receives a ``name`` parameter, which can be:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:165
+#: ../../../doc/en/how-to/usage.rst:172
 msgid ""
 "A full module dotted name, for example ``myproject.plugins``. This dotted "
 "name must be importable."
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:166
+#: ../../../doc/en/how-to/usage.rst:173
 msgid ""
 "The entry-point name of a plugin. This is the name passed to ``importlib`` "
 "when the plugin is registered. For example to early-load the :pypi:`pytest-"
 "cov` plugin you can use::"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:169
+#: ../../../doc/en/how-to/usage.rst:176
 msgid "pytest -p pytest_cov"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:173
+#: ../../../doc/en/how-to/usage.rst:180
 msgid "Disabling plugins"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:175
+#: ../../../doc/en/how-to/usage.rst:182
 msgid ""
 "To disable loading specific plugins at invocation time, use the :option:`-p` "
 "option together with the prefix ``no:``."
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:178
+#: ../../../doc/en/how-to/usage.rst:185
 msgid ""
 "Example: to disable loading the plugin ``doctest``, which is responsible for "
 "executing doctest tests from text files, invoke pytest like this:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:181
+#: ../../../doc/en/how-to/usage.rst:188
 msgid "pytest -p no:doctest"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:189
+#: ../../../doc/en/how-to/usage.rst:196
 msgid "Other ways of calling pytest"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:194
+#: ../../../doc/en/how-to/usage.rst:201
 msgid "Calling pytest through ``python -m pytest``"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:196
+#: ../../../doc/en/how-to/usage.rst:203
 msgid ""
 "You can invoke testing through the Python interpreter from the command line:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:198
+#: ../../../doc/en/how-to/usage.rst:205
 msgid "python -m pytest [...]"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:202
+#: ../../../doc/en/how-to/usage.rst:209
 msgid ""
 "This is almost equivalent to invoking the command line script ``pytest "
 "[...]`` directly, except that calling via ``python`` will also add the "
 "current directory to ``sys.path``."
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:209
+#: ../../../doc/en/how-to/usage.rst:216
 msgid "Calling pytest from Python code"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:211
+#: ../../../doc/en/how-to/usage.rst:218
 msgid "You can invoke ``pytest`` from Python code directly:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:213
+#: ../../../doc/en/how-to/usage.rst:220
 msgid "retcode = pytest.main()"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:217
+#: ../../../doc/en/how-to/usage.rst:224
 msgid ""
 "this acts as if you would call \"pytest\" from the command line. It will not "
 "raise :class:`SystemExit` but return the :ref:`exit code <exit-codes>` "
@@ -330,15 +340,15 @@ msgid ""
 "be undesirable. You can pass in options and arguments explicitly:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:222
+#: ../../../doc/en/how-to/usage.rst:229
 msgid "retcode = pytest.main([\"-x\", \"mytestdir\"])"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:226
+#: ../../../doc/en/how-to/usage.rst:233
 msgid "You can specify additional plugins to ``pytest.main``:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:228
+#: ../../../doc/en/how-to/usage.rst:235
 msgid ""
 "# content of myinvoke.py\n"
 "import sys\n"
@@ -355,18 +365,18 @@ msgid ""
 "    sys.exit(pytest.main([\"-qq\"], plugins=[MyPlugin()]))"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:244
+#: ../../../doc/en/how-to/usage.rst:251
 msgid ""
 "Running it will show that ``MyPlugin`` was added and its hook was invoked:"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:247
+#: ../../../doc/en/how-to/usage.rst:254
 msgid ""
 "$ python myinvoke.py\n"
 "*** test run reporting finishing"
 msgstr ""
 
-#: ../../../doc/en/how-to/usage.rst:255
+#: ../../../doc/en/how-to/usage.rst:262
 msgid ""
 "Calling ``pytest.main()`` will result in importing your tests and any "
 "modules that they import. Due to the caching mechanism of python's import "
