@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 17:34+0000\n"
+"POT-Creation-Date: 2026-12-21 17:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -300,40 +300,54 @@ msgid "You can use ``and``, ``or``, ``not`` and parentheses."
 msgstr ""
 
 #: ../../../doc/en/example/markers.rst:228
+msgid ""
+"Keywords are matched case-insensitively as substrings. For example, ``pytest "
+"-k 'common/'`` can select tests from both ``common/`` and ``uncommon/``. The "
+"file path keyword excludes the ``::`` suffix of the node ID. For example, "
+"use ``-k 'test_server.py and TestClass'`` to match the file and class names "
+"as separate keywords."
+msgstr ""
+
+#: ../../../doc/en/example/markers.rst:234
 msgid "A test's own name is only one of its keywords.  The others are:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:230
+#: ../../../doc/en/example/markers.rst:236
 msgid ""
 "the names of the test's parents, usually the file and class it is in "
 "(``test_server.py``, ``TestClass``);"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:232
+#: ../../../doc/en/example/markers.rst:238
+msgid ""
+"the path from the nearest filesystem collector, usually the test file's path;"
+msgstr ""
+
+#: ../../../doc/en/example/markers.rst:239
 msgid ""
 "the names of the markers applied to it or to its parents (``webtest``, "
 "``device``);"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:234
+#: ../../../doc/en/example/markers.rst:241
 msgid ""
 "attributes set on the test function, as in the legacy ``test_func.slow = "
 "True`` style;"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:236
+#: ../../../doc/en/example/markers.rst:243
 msgid ""
 "any :attr:`extra keywords <_pytest.nodes.Node.extra_keyword_matches>` "
 "explicitly added to it or to its parents."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:239
+#: ../../../doc/en/example/markers.rst:246
 msgid ""
 "Marker names being keywords is why ``-k webtest`` selects "
 "``test_send_http``, whose name contains no ``webtest`` at all:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:242
+#: ../../../doc/en/example/markers.rst:249
 msgid ""
 "$ pytest -v -k webtest\n"
 "=========================== test session starts "
@@ -349,7 +363,7 @@ msgid ""
 "===================== 1 passed, 3 deselected in 0.12s ======================"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:255
+#: ../../../doc/en/example/markers.rst:262
 msgid ""
 "A marker's arguments are not keywords, though, and the match is a substring "
 "one: ``-k device`` selects both ``device`` tests, where :ref:`the -m "
@@ -357,15 +371,15 @@ msgid ""
 "Use :option:`-m` when you want markers and nothing else."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:262
+#: ../../../doc/en/example/markers.rst:269
 msgid "Registering markers"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:268
+#: ../../../doc/en/example/markers.rst:275
 msgid "Registering markers for your test suite is simple:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:270
+#: ../../../doc/en/example/markers.rst:277
 msgid ""
 "# content of pytest.toml\n"
 "[pytest]\n"
@@ -373,19 +387,19 @@ msgid ""
 "\"]"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:276
+#: ../../../doc/en/example/markers.rst:283
 msgid ""
 "Multiple custom markers can be registered, by defining each one in its own "
 "line, as shown in above example."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:278
+#: ../../../doc/en/example/markers.rst:285
 msgid ""
 "You can ask which markers exist for your test suite - the list includes our "
 "just defined ``webtest`` and ``slow`` markers:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:280
+#: ../../../doc/en/example/markers.rst:287
 msgid ""
 "$ pytest --markers\n"
 "@pytest.mark.webtest: mark a test as a webtest.\n"
@@ -437,41 +451,41 @@ msgid ""
 "use @pytest.hookimpl(trylast=True) instead."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:304
+#: ../../../doc/en/example/markers.rst:311
 msgid ""
 "For an example on how to add and work with markers from a plugin, "
 "see :ref:`adding a custom marker from a plugin`."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:309
+#: ../../../doc/en/example/markers.rst:316
 msgid "It is recommended to explicitly register markers so that:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:311
+#: ../../../doc/en/example/markers.rst:318
 msgid "There is one place in your test suite defining your markers"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:313
+#: ../../../doc/en/example/markers.rst:320
 msgid "Asking for existing markers via ``pytest --markers`` gives good output"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:315
+#: ../../../doc/en/example/markers.rst:322
 msgid ""
 "Typos in function markers are treated as an error if you use "
 "the :confval:`strict_markers` configuration option."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:320
+#: ../../../doc/en/example/markers.rst:327
 msgid "Marking whole classes or modules"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:322
+#: ../../../doc/en/example/markers.rst:329
 msgid ""
 "You may use ``pytest.mark`` decorators with classes to apply markers to all "
 "of its test methods:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:325
+#: ../../../doc/en/example/markers.rst:332
 msgid ""
 "# content of test_mark_classlevel.py\n"
 "import pytest\n"
@@ -486,40 +500,40 @@ msgid ""
 "        pass"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:339
+#: ../../../doc/en/example/markers.rst:346
 msgid ""
 "This is equivalent to directly applying the decorator to the two test "
 "functions."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:342
+#: ../../../doc/en/example/markers.rst:349
 msgid ""
 "To apply marks at the module level, use the :globalvar:`pytestmark` global "
 "variable::"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:344
+#: ../../../doc/en/example/markers.rst:351
 msgid ""
 "import pytest\n"
 "pytestmark = pytest.mark.webtest"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:347
+#: ../../../doc/en/example/markers.rst:354
 msgid "or multiple markers::"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:349
+#: ../../../doc/en/example/markers.rst:356
 msgid "pytestmark = [pytest.mark.webtest, pytest.mark.slowtest]"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:352
+#: ../../../doc/en/example/markers.rst:359
 msgid ""
 "Due to legacy reasons, before class decorators were introduced, it is "
 "possible to set the :globalvar:`pytestmark` attribute on a test class like "
 "this:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:355
+#: ../../../doc/en/example/markers.rst:362
 msgid ""
 "import pytest\n"
 "\n"
@@ -528,18 +542,18 @@ msgid ""
 "    pytestmark = pytest.mark.webtest"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:366
+#: ../../../doc/en/example/markers.rst:373
 msgid "Marking individual tests when using parametrize"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:368
+#: ../../../doc/en/example/markers.rst:375
 msgid ""
 "When using parametrize, applying a mark will make it apply to each "
 "individual test. However it is also possible to apply a marker to an "
 "individual test instance:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:372
+#: ../../../doc/en/example/markers.rst:379
 msgid ""
 "import pytest\n"
 "\n"
@@ -553,7 +567,7 @@ msgid ""
 "    assert n + 1 == expected"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:384
+#: ../../../doc/en/example/markers.rst:391
 msgid ""
 "In this example the mark \"foo\" will apply to each of the three tests, "
 "whereas the \"bar\" mark is only applied to the second test. Skip and xfail "
@@ -561,11 +575,11 @@ msgid ""
 "parametrize`."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:391
+#: ../../../doc/en/example/markers.rst:398
 msgid "Custom marker and command line option to control test runs"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:395
+#: ../../../doc/en/example/markers.rst:402
 msgid ""
 "Plugins can provide custom markers and implement specific behaviour based on "
 "it. This is a self-contained example which adds a command line option and a "
@@ -573,7 +587,7 @@ msgid ""
 "environments:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:400
+#: ../../../doc/en/example/markers.rst:407
 msgid ""
 "# content of conftest.py\n"
 "\n"
@@ -604,11 +618,11 @@ msgid ""
 "            pytest.skip(f\"test requires env in {envnames!r}\")"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:429
+#: ../../../doc/en/example/markers.rst:436
 msgid "A test file using this local plugin:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:431
+#: ../../../doc/en/example/markers.rst:438
 msgid ""
 "# content of test_someenv.py\n"
 "\n"
@@ -620,13 +634,13 @@ msgid ""
 "    pass"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:442
+#: ../../../doc/en/example/markers.rst:449
 msgid ""
 "and an example invocation specifying a different environment than what the "
 "test needs:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:445
+#: ../../../doc/en/example/markers.rst:452
 msgid ""
 "$ pytest -E stage2\n"
 "=========================== test session starts "
@@ -640,11 +654,11 @@ msgid ""
 "============================ 1 skipped in 0.12s ============================"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:457
+#: ../../../doc/en/example/markers.rst:464
 msgid "and here is one that specifies exactly the environment needed:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:459
+#: ../../../doc/en/example/markers.rst:466
 msgid ""
 "$ pytest -E stage1\n"
 "=========================== test session starts "
@@ -658,12 +672,12 @@ msgid ""
 "============================ 1 passed in 0.12s ============================="
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:471
+#: ../../../doc/en/example/markers.rst:478
 msgid ""
 "The :option:`--markers` option always gives you a list of available markers:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:473
+#: ../../../doc/en/example/markers.rst:480
 msgid ""
 "$ pytest --markers\n"
 "@pytest.mark.env(name): mark test to run only on named environment\n"
@@ -713,15 +727,15 @@ msgid ""
 "use @pytest.hookimpl(trylast=True) instead."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:498
+#: ../../../doc/en/example/markers.rst:505
 msgid "Passing a callable to custom markers"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:502
+#: ../../../doc/en/example/markers.rst:509
 msgid "Below is the config file that will be used in the next examples:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:504
+#: ../../../doc/en/example/markers.rst:511
 msgid ""
 "# content of conftest.py\n"
 "import sys\n"
@@ -733,7 +747,7 @@ msgid ""
 "        sys.stdout.flush()"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:515
+#: ../../../doc/en/example/markers.rst:522
 msgid ""
 "A custom marker can have its argument set, i.e. ``args`` and ``kwargs`` "
 "properties, defined by either invoking it as a callable or using "
@@ -741,7 +755,7 @@ msgid ""
 "effect most of the time."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:517
+#: ../../../doc/en/example/markers.rst:524
 msgid ""
 "However, if there is a callable as the single positional argument with no "
 "keyword arguments, using the ``pytest.mark.MARKER_NAME(c)`` will not pass "
@@ -750,7 +764,7 @@ msgid ""
 "``pytest.mark.MARKER_NAME.with_args`` comes to the rescue:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:519
+#: ../../../doc/en/example/markers.rst:526
 msgid ""
 "# content of test_custom_marker.py\n"
 "import pytest\n"
@@ -765,11 +779,11 @@ msgid ""
 "    pass"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:533
+#: ../../../doc/en/example/markers.rst:540
 msgid "The output is as follows:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:535
+#: ../../../doc/en/example/markers.rst:542
 msgid ""
 "$ pytest -q -s\n"
 "Mark(name='my_marker', args=(<function hello_world at 0xdeadbeef0001>,), "
@@ -778,7 +792,7 @@ msgid ""
 "1 passed in 0.12s"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:542
+#: ../../../doc/en/example/markers.rst:549
 msgid ""
 "We can see that the custom marker has its argument set extended with the "
 "function ``hello_world``. This is the key difference between creating a "
@@ -786,18 +800,18 @@ msgid ""
 "and using ``with_args``."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:546
+#: ../../../doc/en/example/markers.rst:553
 msgid "Reading markers which were set from multiple places"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:552
+#: ../../../doc/en/example/markers.rst:559
 msgid ""
 "If you are heavily using markers in your test suite you may encounter the "
 "case where a marker is applied several times to a test function.  From "
 "plugin code you can read over all such settings.  Example:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:555
+#: ../../../doc/en/example/markers.rst:562
 msgid ""
 "# content of test_mark_three_times.py\n"
 "import pytest\n"
@@ -812,13 +826,13 @@ msgid ""
 "        pass"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:569
+#: ../../../doc/en/example/markers.rst:576
 msgid ""
 "Here we have the marker \"glob\" applied three times to the same test "
 "function.  From a conftest file we can read it like this:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:572
+#: ../../../doc/en/example/markers.rst:579
 msgid ""
 "# content of conftest.py\n"
 "import sys\n"
@@ -830,11 +844,11 @@ msgid ""
 "        sys.stdout.flush()"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:583
+#: ../../../doc/en/example/markers.rst:590
 msgid "Let's run this without capturing output and see what we get:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:585
+#: ../../../doc/en/example/markers.rst:592
 msgid ""
 "$ pytest -q -s\n"
 "glob args=('function',) kwargs={'x': 3}\n"
@@ -844,11 +858,11 @@ msgid ""
 "1 passed in 0.12s"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:595
+#: ../../../doc/en/example/markers.rst:602
 msgid "Marking platform specific tests with pytest"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:599
+#: ../../../doc/en/example/markers.rst:606
 msgid ""
 "Consider you have a test suite which marks tests for particular platforms, "
 "namely ``pytest.mark.darwin``, ``pytest.mark.win32`` etc. and you also have "
@@ -857,7 +871,7 @@ msgid ""
 "could use the following plugin:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:605
+#: ../../../doc/en/example/markers.rst:612
 msgid ""
 "# content of conftest.py\n"
 "#\n"
@@ -876,13 +890,13 @@ msgid ""
 "        pytest.skip(f\"cannot run on platform {plat}\")"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:622
+#: ../../../doc/en/example/markers.rst:629
 msgid ""
 "then tests will be skipped if they were specified for a different platform. "
 "Let's do a little test file to show how this looks like:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:625
+#: ../../../doc/en/example/markers.rst:632
 msgid ""
 "# content of test_plat.py\n"
 "\n"
@@ -908,11 +922,11 @@ msgid ""
 "    pass"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:650
+#: ../../../doc/en/example/markers.rst:657
 msgid "then you will see two tests skipped and two executed tests as expected:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:652
+#: ../../../doc/en/example/markers.rst:659
 msgid ""
 "$ pytest -rs # this option reports skip reasons\n"
 "=========================== test session starts "
@@ -929,13 +943,13 @@ msgid ""
 "======================= 2 passed, 2 skipped in 0.12s ======================="
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:666
+#: ../../../doc/en/example/markers.rst:673
 msgid ""
 "Note that if you specify a platform via the marker-command line option like "
 "this:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:668
+#: ../../../doc/en/example/markers.rst:675
 msgid ""
 "$ pytest -m linux\n"
 "=========================== test session starts "
@@ -949,24 +963,24 @@ msgid ""
 "===================== 1 passed, 3 deselected in 0.12s ======================"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:680
+#: ../../../doc/en/example/markers.rst:687
 msgid ""
 "then the unmarked-tests will not be run.  It is thus a way to restrict the "
 "run to the specific tests."
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:683
+#: ../../../doc/en/example/markers.rst:690
 msgid "Automatically adding markers based on test names"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:687
+#: ../../../doc/en/example/markers.rst:694
 msgid ""
 "If you have a test suite where test function names indicate a certain type "
 "of test, you can implement a hook that automatically defines markers so that "
 "you can use the :option:`-m` option with it. Let's look at this test module:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:692
+#: ../../../doc/en/example/markers.rst:699
 msgid ""
 "# content of test_module.py\n"
 "\n"
@@ -987,13 +1001,13 @@ msgid ""
 "    assert 0"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:712
+#: ../../../doc/en/example/markers.rst:719
 msgid ""
 "We want to dynamically define two markers and can do it in a ``conftest.py`` "
 "plugin:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:715
+#: ../../../doc/en/example/markers.rst:722
 msgid ""
 "# content of conftest.py\n"
 "\n"
@@ -1008,11 +1022,11 @@ msgid ""
 "            item.add_marker(pytest.mark.event)"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:729
+#: ../../../doc/en/example/markers.rst:736
 msgid "We can now use the ``-m option`` to select one set:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:731
+#: ../../../doc/en/example/markers.rst:738
 msgid ""
 "$ pytest -m interface --tb=short\n"
 "=========================== test session starts "
@@ -1042,11 +1056,11 @@ msgid ""
 "===================== 2 failed, 2 deselected in 0.12s ======================"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:755
+#: ../../../doc/en/example/markers.rst:762
 msgid "or to select both \"event\" and \"interface\" tests:"
 msgstr ""
 
-#: ../../../doc/en/example/markers.rst:757
+#: ../../../doc/en/example/markers.rst:764
 msgid ""
 "$ pytest -m \"interface or event\" --tb=short\n"
 "=========================== test session starts "
