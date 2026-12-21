@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../doc/en/example/customdirectory.rst:4
 msgid "Using a custom directory collector"
-msgstr ""
+msgstr "தனிப்பயன் கோப்பகச் சேகரிப்பானைப் பயன்படுத்துதல்"
 
 #: ../../../doc/en/example/customdirectory.rst:6
 msgid ""
@@ -29,10 +29,15 @@ msgid ""
 "write your own :class:`pytest.Directory` collector, and "
 "use :hook:`pytest_collect_directory` to hook it up."
 msgstr ""
+"இயல்பாக, `pytest` ஆனது `__init__.py` கோப்புகளைக் கொண்ட "
+"கோப்பகங்களை :class:`pytest.Package` மூலமாகவும், பிற "
+"கோப்பகங்களை :class:`pytest.Dir` மூலமாகவும் சேகரிக்கிறது. ஒரு கோப்பகம் சேகரிக்கப்படும் "
+"விதத்தைத் தனிப்பயனாக்க விரும்பினால், நீங்கள் சொந்தமாக ஒரு :class:`pytest.Directory` "
+"சேகரிப்பானை உருவாக்கி, :hook:`pytest_collect_directory` மூலம் அதை இணைக்கலாம்."
 
 #: ../../../doc/en/example/customdirectory.rst:14
 msgid "A basic example for a directory manifest file"
-msgstr ""
+msgstr "கோப்பக மேனிஃபெஸ்ட் கோப்பிற்கான ஒரு அடிப்படை உதாரணம்"
 
 #: ../../../doc/en/example/customdirectory.rst:16
 msgid ""
@@ -43,6 +48,13 @@ msgid ""
 "supported, however you can imagine adding other keys, such as exclusions and "
 "globs."
 msgstr ""
+"ஒவ்வொரு கோப்பகத்திற்கும் ஏற்ப, தரவு சேகரிப்பு செய்யப்படும் முறையை நீங்கள் மாற்றியமைக்க "
+"விரும்புகிறீர்கள் என்று வைத்துக்கொள்வோம். இதற்கான ஒரு உதாரண `conftest.py` செருகுநிரல் "
+"கீழே கொடுக்கப்பட்டுள்ளது. இது, அந்தந்த கோப்பகங்களில் `manifest.json` என்ற கோப்பை "
+"வைத்திருக்க அனுமதிக்கிறது; இந்தக் கோப்பு, அந்த குறிப்பிட்ட கோப்பகத்தில் தரவு சேகரிப்பு "
+"எவ்வாறு நடைபெற வேண்டும் என்பதை வரையறுக்கிறது. இந்த உதாரணத்தில், கோப்புகளின் ஒரு எளிய "
+"பட்டியல் மட்டுமே ஆதரிக்கப்படுகிறது. இருப்பினும், இதில் விலக்குகள் அல்லது குளோப் பேட்டர்ன்கள் "
+"போன்ற பிற அம்சங்களையும் நீங்கள் சேர்த்துக்கொள்ளலாம்."
 
 #: ../../../doc/en/example/customdirectory/conftest.py:1
 msgid ""

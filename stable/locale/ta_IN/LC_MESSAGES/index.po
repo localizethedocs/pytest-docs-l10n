@@ -229,7 +229,7 @@ msgstr ""
 
 #: ../../../doc/en/index.rst:141
 msgid "pytest for enterprise"
-msgstr ""
+msgstr "நிறுவனங்களுக்கான pytest"
 
 #: ../../../doc/en/index.rst:143
 msgid "Available as part of the Tidelift Subscription."
