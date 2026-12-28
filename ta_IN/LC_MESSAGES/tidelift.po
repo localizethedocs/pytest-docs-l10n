@@ -1,0 +1,169 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2015, holger krekel and pytest-dev team
+# This file is distributed under the same license as the pytest package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pytest 8\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-07 06:32+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ta_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../doc/en/tidelift.rst:2
+msgid "pytest for enterprise"
+msgstr "நிறுவனங்களுக்கான pytest"
+
+#: ../../../doc/en/tidelift.rst:4
+msgid ""
+"`Tidelift`_ is working with the maintainers of pytest and thousands of other "
+"open source projects to deliver commercial support and maintenance for the "
+"open source dependencies you use to build your applications. Save time, "
+"reduce risk, and improve code health, while paying the maintainers of the "
+"exact dependencies you use."
+msgstr ""
+"`Tidelift`_, `pytest` மற்றும் ஆயிரக்கணக்கான பிற திறந்தநிலை மென்பொருள் திட்டங்களின் "
+"பராமரிப்பாளர்களுடன் இணைந்து செயல்படுகிறது. உங்கள் மென்பொருள் பயன்பாடுகளை உருவாக்க நீங்கள் "
+"பயன்படுத்தும் திறந்தநிலை மென்பொருள் கூறுகள் ஒவ்வொன்றிற்கும், வணிக ரீதியான ஆதரவையும் "
+"பராமரிப்பையும் இது வழங்குகிறது. நீங்கள் பயன்படுத்தும் மென்பொருள் கூறுகளின் "
+"பராமரிப்பாளர்களுக்கு நேரடியாகக் கட்டணம் செலுத்துவதன் மூலம், உங்கள் நேரத்தைச் சேமிக்கவும், "
+"அபாயங்களைக் குறைக்கவும், குறியீட்டின் தரத்தை மேம்படுத்தவும் இது உதவுகிறது."
+
+#: ../../../doc/en/tidelift.rst:9
+msgid ""
+"`Get more details <https://tidelift.com/subscription/pkg/pypi-pytest?"
+"utm_source=pypi-pytest&utm_medium=referral&utm_campaign=enterprise>`_"
+msgstr ""
+"`மேலும் விவரங்களைப் பெறவும் <https://tidelift.com/subscription/pkg/pypi-pytest?"
+"utm_source=pypi-pytest&utm_medium=referral&utm_campaign=enterprise>`_"
+
+#: ../../../doc/en/tidelift.rst:11
+msgid ""
+"The Tidelift Subscription is a managed open source subscription for "
+"application dependencies covering millions of open source projects across "
+"JavaScript, Python, Java, PHP, Ruby, .NET, and more."
+msgstr ""
+"Tidelift சந்தா என்பது, JavaScript, Python, Java, PHP, Ruby, .NET உள்ளிட்ட பல்வேறு "
+"தளங்களில் உள்ள லட்சக்கணக்கான திறந்தநிலை மென்பொருள் திட்டங்களை உள்ளடக்கிய, பயன்பாட்டுச் "
+"சார்புகளுக்கான ஒரு நிர்வகிக்கப்படும் திறந்தநிலை மென்பொருள் சந்தா சேவையாகும்."
+
+#: ../../../doc/en/tidelift.rst:13
+msgid "Your subscription includes:"
+msgstr "உங்கள் சந்தாவில் அடங்குபவை:"
+
+#: ../../../doc/en/tidelift.rst:15
+msgid "**Security updates**"
+msgstr "**பாதுகாப்பு மேம்படுத்தல்கள்**"
+
+#: ../../../doc/en/tidelift.rst:17
+msgid ""
+"Tidelift's security response team coordinates patches for new breaking "
+"security vulnerabilities and alerts immediately through a private channel, "
+"so your software supply chain is always secure."
+msgstr ""
+"டைட்லிஃப்ட்டின் பாதுகாப்பு மீட்புக் குழு, புதிதாக உருவாகும் பாதுகாப்பு குறைபாடுகளுக்கான "
+"திருத்தங்களை ஒருங்கிணைத்து, ஒரு பிரத்யேக வழித்தடத்தின் மூலம் உடனடியாக எச்சரிக்கை "
+"செய்வதால், உங்கள் மென்பொருள் விநியோகச் சங்கிலி எப்போதும் பாதுகாப்பாக இருக்கும்."
+
+#: ../../../doc/en/tidelift.rst:19
+msgid "**Licensing verification and indemnification**"
+msgstr "**உரிமச் சரிபார்ப்பு மற்றும் இழப்பீடு**"
+
+#: ../../../doc/en/tidelift.rst:21
+msgid ""
+"Tidelift verifies license information to enable easy policy enforcement and "
+"adds intellectual property indemnification to cover creators and users in "
+"case something goes wrong. You always have a 100% up-to-date bill of "
+"materials for your dependencies to share with your legal team, customers, or "
+"partners."
+msgstr ""
+"எளிதான கொள்கை அமலாக்கத்தை செயல்படுத்த டைட்லிஃப்ட் உரிமத் தகவலைச் சரிபார்க்கிறது, மேலும் "
+"ஏதேனும் தவறு நடந்தால் உருவாக்குநர்கள் மற்றும் பயனர்களைப் பாதுகாக்க அறிவுசார் சொத்துரிமை "
+"இழப்பீட்டையும் சேர்க்கிறது. உங்கள் சட்டக் குழு, வாடிக்கையாளர்கள் அல்லது கூட்டாளர்களுடன் "
+"பகிர்ந்துகொள்ள, உங்களின் சார்புநிலைகளுக்கான 100% புதுப்பிக்கப்பட்ட மூலப்பொருட்களின் பட்டியல் "
+"உங்களிடம் எப்போதும் இருக்கும்."
+
+#: ../../../doc/en/tidelift.rst:23
+msgid "**Maintenance and code improvement**"
+msgstr "**பராமரிப்பு மற்றும் நிரல் மேம்பாடு**"
+
+#: ../../../doc/en/tidelift.rst:25
+msgid ""
+"Tidelift ensures the software you rely on keeps working as long as you need "
+"it to work. Your managed dependencies are actively maintained and we recruit "
+"additional maintainers where required."
+msgstr ""
+"நீங்கள் சார்ந்திருக்கும் மென்பொருள், உங்களுக்குத் தேவைப்படும் காலம்வரை தொடர்ந்து செயல்படுவதை "
+"Tidelift உறுதி செய்கிறது. நீங்கள் பயன்படுத்தும் மென்பொருள் கூறுகள் முறையாகப் "
+"பராமரிக்கப்படுகின்றன; மேலும் தேவைப்படும் இடங்களில் கூடுதல் பராமரிப்பாளர்களை நாங்கள் "
+"பணியமர்த்துகிறோம்."
+
+#: ../../../doc/en/tidelift.rst:27
+msgid "**Package selection and version guidance**"
+msgstr "**தொகுப்புத் தேர்வு மற்றும் பதிப்பு வழிகாட்டுதல்**"
+
+#: ../../../doc/en/tidelift.rst:29
+msgid ""
+"Tidelift helps you choose the best open source packages from the start—and "
+"then guide you through updates to stay on the best releases as new issues "
+"arise."
+msgstr ""
+"Tidelift, தொடக்கத்திலிருந்தே மிகச்சிறந்த திறந்தநிலை மென்பொருள் தொகுப்புகளைத் "
+"தேர்ந்தெடுக்க உங்களுக்கு உதவுகிறது; மேலும், புதிய சிக்கல்கள் ஏற்படும்போது, ​​எப்போதும் "
+"சிறந்த பதிப்புகளைப் பயன்படுத்தும் வகையில் மேம்படுத்தல்களுக்கான வழிகாட்டுதலையும் "
+"வழங்குகிறது."
+
+#: ../../../doc/en/tidelift.rst:31
+msgid "**Roadmap input**"
+msgstr "**செயல்வரைபட உள்ளீடு**"
+
+#: ../../../doc/en/tidelift.rst:33
+msgid ""
+"Take a seat at the table with the creators behind the software you use. "
+"Tidelift's participating maintainers earn more income as their software is "
+"used by more subscribers, so they're interested in knowing what you need."
+msgstr ""
+"நீங்கள் பயன்படுத்தும் மென்பொருளை உருவாக்கியவர்களுடன் கலந்துரையாடலில் இணையுங்கள். Tidelift "
+"தளத்தில் பங்கேற்கும் மென்பொருள் பராமரிப்பாளர்கள், தங்கள் மென்பொருளைப் பயன்படுத்தும் "
+"சந்தாதாரர்களின் எண்ணிக்கை அதிகரிக்கும் போது கூடுதல் வருமானம் பெறுகிறார்கள்; எனவே, "
+"உங்களுக்கு என்ன தேவை என்பதை அறிந்துகொள்வதில் அவர்கள் மிகுந்த ஆர்வம் காட்டுகிறார்கள்."
+
+#: ../../../doc/en/tidelift.rst:35
+msgid "**Tooling and cloud integration**"
+msgstr "கருவித்தொகுப்பு மற்றும் கிளவுட் ஒருங்கிணைப்பு"
+
+#: ../../../doc/en/tidelift.rst:37
+msgid ""
+"Tidelift works with GitHub, GitLab, BitBucket, and every cloud platform (and "
+"other deployment targets, too)."
+msgstr ""
+"Tidelift ஆனது GitHub, GitLab, BitBucket மற்றும் அனைத்து கிளவுட் தளங்களுடனும் "
+"(மேலும் பிற வரிசைப்படுத்தல் இலக்குகளுடனும்) இணைந்து செயல்படுகிறது."
+
+#: ../../../doc/en/tidelift.rst:39
+msgid ""
+"The end result? All of the capabilities you expect from commercial-grade "
+"software, for the full breadth of open source you use. That means less time "
+"grappling with esoteric open source trivia, and more time building your own "
+"applications—and your business."
+msgstr ""
+"இதன் இறுதி முடிவு என்ன? நீங்கள் பயன்படுத்தும் அனைத்து ஓப்பன் சோர்ஸ் மென்பொருட்களிலும், வணிகத் "
+"தரத்திலான மென்பொருட்களில் எதிர்பார்க்கக்கூடிய அனைத்து அம்சங்களும் உங்களுக்குக் கிடைக்கும். "
+"அதாவது, ஓப்பன் சோர்ஸ் தொடர்பான சிக்கலான நுணுக்கங்களை ஆராய்வதில் நேரத்தைச் செலவிடுவதற்குப் "
+"பதிலாக, உங்கள் சொந்த அப்ளிகேஷன்களை உருவாக்குவதிலும், உங்கள் வணிகத்தை மேம்படுத்துவதிலும் "
+"அதிக நேரத்தைச் செலவிட முடியும்."
+
+#: ../../../doc/en/tidelift.rst:43
+msgid ""
+"`Request a demo <https://tidelift.com/subscription/request-a-demo?"
+"utm_source=pypi-pytest&utm_medium=referral&utm_campaign=enterprise>`_"
+msgstr ""
+"`டெமோவைக் கோரவும் <https://tidelift.com/subscription/request-a-demo?"
+"utm_source=pypi-pytest&utm_medium=referral&utm_campaign=enterprise>`_"

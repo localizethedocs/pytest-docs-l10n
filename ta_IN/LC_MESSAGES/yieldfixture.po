@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2015, holger krekel and pytest-dev team
+# This file is distributed under the same license as the pytest package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pytest 8\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-07 06:32+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ta_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../doc/en/yieldfixture.rst:6
+msgid "\"yield_fixture\" functions"
+msgstr "\"yield_fixture\" செயல்பாடுகள்"
+
+#: ../../../doc/en/yieldfixture.rst:13
+msgid ""
+"Since pytest-3.0, fixtures using the normal ``fixture`` decorator can use a "
+"``yield`` statement to provide fixture values and execute teardown code, "
+"exactly like ``yield_fixture`` in previous versions."
+msgstr ""
+"Pytest-3.0 பதிப்பிலிருந்து, சாதாரண ``fixture`` டெக்கரேட்டரைப் பயன்படுத்தும் "
+"ஃபிக்ஸ்சர்கள், முந்தைய பதிப்புகளில் இருந்த ``yield_fixture`` போலவே, ``yield`` கூற்றைப் "
+"பயன்படுத்தி ஃபிக்ஸ்சர் மதிப்புகளை வழங்கவும், டீர்டவுன் குறியீட்டைச் செயல்படுத்தவும் "
+"அனுமதிக்கின்றன."
+
+#: ../../../doc/en/yieldfixture.rst:17
+msgid ""
+"Marking functions as ``yield_fixture`` is still supported, but deprecated "
+"and should not be used in new code."
+msgstr ""
+"``yield_fixture`` எனச் செயல்பாடுகளைக் குறிப்பது இன்னும் ஆதரிக்கப்படுகிறது, ஆனால் இது "
+"கைவிடப்பட வேண்டிய ஒன்றாகக் கருதப்படுகிறது; எனவே புதிய குறியீடுகளில் இதைப் பயன்படுத்தக் "
+"கூடாது."
