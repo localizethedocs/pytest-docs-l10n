@@ -47,9 +47,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-15 11:11:52 -0300",
-      "hash" : "50234b4e670064c42a4c29cb6258115a2079ba4c",
-      "title" : "Fix startup crash on Python 3.10.0 caused by missing NodeId cache (#15342)"
+      "date" : "2026-12-28 18:08:47 +0100",
+      "hash" : "4d8466c895b2fb71976c5b3c263d0bdc64fdb3e2",
+      "title" : "Merge pull request #15116 from DawnofGenX/fix-raisesgroup-check-14324"
     }
   },
   "type" : "branch",

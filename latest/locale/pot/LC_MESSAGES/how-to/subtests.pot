@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pytest latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-06 11:54+0000\n"
+"POT-Creation-Date: 2026-12-28 18:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -95,7 +95,7 @@ msgid ""
 "SUBFAILED[custom message] (i=1) test_subtest.py::test - assert (1 % 2) == 0\n"
 "SUBFAILED[custom message] (i=3) test_subtest.py::test - assert (3 % 2) == 0\n"
 "FAILED test_subtest.py::test - contains 2 failed subtests\n"
-"3 failed, 3 subtests passed in 0.12s"
+"1 failed, 3 subtests passed, 2 subtests failed in 0.12s"
 msgstr ""
 
 #: ../../../doc/en/how-to/subtests.rst:64
@@ -118,14 +118,20 @@ msgid ""
 "end on its own."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:71
+#: ../../../doc/en/how-to/subtests.rst:70
 msgid ""
-"Note that it is possible to use ``subtests`` multiple times in the same "
-"test, or even mix and match with normal assertions outside the ``subtests."
-"test`` block:"
+"In the final summary line, ``failed`` counts tests, while ``subtests "
+"passed`` and ``subtests failed`` count individual subtests."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:74
+#: ../../../doc/en/how-to/subtests.rst:73
+msgid ""
+"Note that it is possible to use ``subtests`` multiple times in the same "
+"test, or even mix and match with normal assertions outside the "
+"``subtests.test`` block:"
+msgstr ""
+
+#: ../../../doc/en/how-to/subtests.rst:76
 msgid ""
 "def test(subtests):\n"
 "    for i in range(5):\n"
@@ -139,113 +145,113 @@ msgid ""
 "            assert i % 2 == 0"
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:89
+#: ../../../doc/en/how-to/subtests.rst:91
 msgid "See :ref:`parametrize` for an alternative to subtests."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:93
-msgid "Verbosity"
-msgstr ""
-
 #: ../../../doc/en/how-to/subtests.rst:95
-msgid ""
-"By default, only **subtest failures** are shown. Higher verbosity levels (:"
-"option:`-v`) will also show progress output for **passed** subtests."
+msgid "Verbosity"
 msgstr ""
 
 #: ../../../doc/en/how-to/subtests.rst:97
 msgid ""
-"It is possible to control the verbosity of subtests by setting :confval:"
-"`verbosity_subtests`."
+"By default, only **subtest failures** are shown. Higher verbosity levels "
+"(:option:`-v`) will also show progress output for **passed** subtests."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:101
-msgid "Typing"
+#: ../../../doc/en/how-to/subtests.rst:99
+msgid ""
+"It is possible to control the verbosity of subtests by "
+"setting :confval:`verbosity_subtests`."
 msgstr ""
 
 #: ../../../doc/en/how-to/subtests.rst:103
+msgid "Typing"
+msgstr ""
+
+#: ../../../doc/en/how-to/subtests.rst:105
 msgid ""
 ":class:`pytest.Subtests` is exported so it can be used in type annotations:"
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:105
+#: ../../../doc/en/how-to/subtests.rst:107
 msgid "def test(subtests: pytest.Subtests) -> None: ..."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:112
+#: ../../../doc/en/how-to/subtests.rst:114
 msgid "Parametrization vs Subtests"
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:114
+#: ../../../doc/en/how-to/subtests.rst:116
 msgid ""
 "While :ref:`traditional pytest parametrization <parametrize>` and "
 "``subtests`` are similar, they have important differences and use cases."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:118
+#: ../../../doc/en/how-to/subtests.rst:120
 msgid "Parametrization"
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:120
+#: ../../../doc/en/how-to/subtests.rst:122
 msgid "Happens at collection time."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:121
+#: ../../../doc/en/how-to/subtests.rst:123
 msgid "Generates individual tests."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:122
+#: ../../../doc/en/how-to/subtests.rst:124
 msgid "Parametrized tests can be referenced from the command line."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:123
+#: ../../../doc/en/how-to/subtests.rst:125
 msgid ""
 "Plays well with plugins that handle test execution, such as :option:`--last-"
 "failed`."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:124
+#: ../../../doc/en/how-to/subtests.rst:126
 msgid "Ideal for decision table testing."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:127
+#: ../../../doc/en/how-to/subtests.rst:129
 msgid "Subtests"
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:129
+#: ../../../doc/en/how-to/subtests.rst:131
 msgid "Happen during test execution."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:130
+#: ../../../doc/en/how-to/subtests.rst:132
 msgid "Are not known at collection time."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:131
+#: ../../../doc/en/how-to/subtests.rst:133
 msgid "Can be generated dynamically."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:132
+#: ../../../doc/en/how-to/subtests.rst:134
 msgid "Cannot be referenced individually from the command line."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:133
+#: ../../../doc/en/how-to/subtests.rst:135
 msgid "Plugins that handle test execution cannot target individual subtests."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:134
+#: ../../../doc/en/how-to/subtests.rst:136
 msgid ""
 "An assertion failure inside a subtest does not interrupt the test, letting "
 "users see all failures in the same report."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:139
+#: ../../../doc/en/how-to/subtests.rst:141
 msgid ""
 "This feature was originally implemented as a separate plugin in `pytest-"
 "subtests <https://github.com/pytest-dev/pytest-subtests>`__, but since "
 "``9.0`` has been merged into the core."
 msgstr ""
 
-#: ../../../doc/en/how-to/subtests.rst:141
+#: ../../../doc/en/how-to/subtests.rst:143
 msgid ""
 "The core implementation should be compatible with the plugin implementation, "
 "except it does not contain custom command-line options to control subtest "
